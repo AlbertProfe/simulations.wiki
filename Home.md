@@ -13,6 +13,10 @@ Welcome to the simulations wiki!
 
 ## Tech stack
 
+- Spring Boot
+- Thymeleaf
+- Api Rest
+
 # Screenshots running
 
 ## Web
