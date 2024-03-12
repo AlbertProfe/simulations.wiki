@@ -13,6 +13,8 @@ Welcome to the simulations wiki!
 - Spring Web
 - DevTools
 
+[pom.xml](https://github.com/AlbertProfe/simulations/blob/master/pom.xml)
+
 ## Tech stack
 
 - Spring Boot
