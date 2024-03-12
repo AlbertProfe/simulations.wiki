@@ -6,6 +6,8 @@ Welcome to the simulations wiki!
 
 ## Dependencies
 
+**Maven Project** from [Spring Boot init](https://start.spring.io/)
+
 - Lombock
 - Java Faker
 - Spring Web
