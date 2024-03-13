@@ -1,4 +1,11 @@
 
+# Create project
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/c58f9924-6d80-41f9-b4fe-6ee98c3e8ac1)
+
+
+[create project](https://start.spring.io/#!type=maven-project&language=java&platformVersion=3.2.3&packaging=jar&jvmVersion=17&groupId=com.example&artifactId=demo&name=demo&description=Demo%20project%20for%20Spring%20Boot&packageName=com.example.demo&dependencies=web,devtools,lombok,thymeleaf)
+
 # Project structure
 
 ![basic project structure](https://github.com/AlbertProfe/simulations/assets/20115148/bf485c2c-c753-40c5-8420-3de015cb1a73)
@@ -7,10 +14,11 @@
 
 **Maven Project** from [Spring Boot init](https://start.spring.io/)
 
-- Lombock
-- Java Faker
-- Spring Web
-- DevTools
+- [Project Lombok](https://projectlombok.org/)
+- [Java Faker](https://github.com/DiUS/java-faker)
+- [Spring Boot 3.2.3](https://start.spring.io/)
+- [Developer tools](https://docs.spring.io/spring-boot/docs/1.5.16.RELEASE/reference/html/using-boot-devtools.html)
+- [Thymeleaf](https://www.thymeleaf.org/)
 
 [pom.xml](https://github.com/AlbertProfe/simulations/blob/master/pom.xml)
 
@@ -19,6 +27,20 @@
 - Spring Boot
 - Thymeleaf
 - Api Rest
+
+## Model
+
+### `simulation` java class
+
+[simulation.java](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/java/com/example/demo/Simulation.java)
+
+
+`
+
+
+
+`
+
 
 # Screenshots running
 
