@@ -129,25 +129,42 @@ One of the notable features of H2 Database is its ability to run in embedded mod
 
 **H2 Database is popular among developers for its simplicity, performance, and ease of integration, making it a preferred choice for projects requiring an embedded or lightweight database solution.**
 
+## H2 connection
+
+```
+2024-03-13T15:56:23.178+01:00  INFO 359 --- [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2 user=SA
+2024-03-13T15:56:23.183+01:00  INFO 359 --- [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-03-13T15:56:23.215+01:00  INFO 359 --- [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2'
+```
+Upon startup, **Spring Boot initializes a connection pool using HikariCP**, a high-performance `JDBC connection` pooling library. It logs the addition of a connection named `conn0`, indicating the **successful** creation of the connection to the **H2 in-memory database**.
+
+The URL `jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2` specifies the **database connection details**, including the database type (H2), the in-memory storage (`mem`), and a unique identifier (`0f74afd0-eefb-4b37-af9f-64249cb2ffa2`).
+
+Subsequently, Spring Boot confirms the completion of the startup process for the Hikari connection pool, indicating that it's ready to handle database connections.
+
+Additionally, Spring Boot autoconfigures the H2 console, making it available at the '/h2-console' **endpoint**.
+
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/85c49460-8f43-4ead-97fd-f5e12c8898df)
+
+
 ## Step-by-step open web console
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/fab5d0a8-64a0-439c-baba-09d851a92c4c)
+1. **URL**: Navigate to `http://localhost:8083/h2-console`
+2. **Select H2 Embedded**: Choose the H2 embedded database option
+3. **Driver Class and JDBC URL**: Use `org.h2.Driver` as the driver class and `jdbc:h2:mem:database-connection-unique-id` as the JDBC URL
+4. **Username and Password**: Enter `sa` as both the username and no password
 
-1. **URL**: Navigate to `http://localhost:8083/h2-console`.
-2. **Select H2 Embedded**: Choose the H2 embedded database option.
-3. **Driver Class and JDBC URL**: Use `org.h2.Driver` as the driver class and `jdbc:h2:mem:**your-hash**` as the JDBC URL.
-4. **Username and Password**: Enter `sa` as both the username and password.
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/fab5d0a8-64a0-439c-baba-09d851a92c4c)
 
 ## H2 console
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/a9b37f36-dd41-4d1b-85b6-5395ddde4e58)
 
 
-
 # Outputs & Running 
 
 ## Screenshots
-
 
 
 ### API rest
