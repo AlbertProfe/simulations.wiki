@@ -1,5 +1,13 @@
 Welcome to the simulations wiki!
 
+# Code iterations
+
+| Code Version | Commit | Folder-Tree | Output |
+| -- | -- | -- | -- |
+| [GitHub code v0.0]()  | create project and core business logic |  |
+| [GitHub code v0.1]()  | create project and core business logic |  |
+| [GitHub code v0.2]()  | create project and core business logic |  |
+
 # Project structure
 
 ![basic project structure](https://github.com/AlbertProfe/simulations/assets/20115148/bf485c2c-c753-40c5-8420-3de015cb1a73)
