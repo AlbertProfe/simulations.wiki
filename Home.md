@@ -38,6 +38,6 @@ This **Spring Boot application** serves as the server backend for a **React web 
 
 By integrating with React, users can access dynamic content and functionalities provided by the backend, enhancing the overall user experience. The backend handles requests from the React frontend, processes data, and interacts with the database using JPA repository, ensuring data integrity and reliability.
 
-<mark>This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the **decoupled** nature of the frontend and backend components.</mark>
+> This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the **decoupled** nature of the frontend and backend components.
 
 Additionally, using JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database.
