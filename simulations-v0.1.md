@@ -1,12 +1,16 @@
 
 # Create project
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/c58f9924-6d80-41f9-b4fe-6ee98c3e8ac1)
-
+<p align="center">
+<img src="https://github.com/AlbertProfe/simulations/assets/20115148/c58f9924-6d80-41f9-b4fe-6ee98c3e8ac1" width="750">
+</p>
 
 [create project](https://start.spring.io/#!type=maven-project&language=java&platformVersion=3.2.3&packaging=jar&jvmVersion=17&groupId=com.example&artifactId=demo&name=demo&description=Demo%20project%20for%20Spring%20Boot&packageName=com.example.demo&dependencies=web,devtools,lombok,thymeleaf)
 
-# Project structure
+# Project
+
+- IDE: IntelliJIdea Community 2023.3
+
+## Project structure
 
 ![basic project structure](https://github.com/AlbertProfe/simulations/assets/20115148/bf485c2c-c753-40c5-8420-3de015cb1a73)
 
@@ -27,6 +31,8 @@
 - Spring Boot 3.2.3
 - Thymeleaf 3.1.2
 - Api Rest
+
+# Code
 
 ## Model
 
@@ -54,15 +60,28 @@ public class Simulation {
 
 
 ```
+## Configuration
+
 ### application.properties
 
 [application.properties](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/resources/application.properties)
+
+```java
+server.port=8083 
+```
+
 
 - [Embedded Web Servers](https://docs.spring.io/spring-boot/docs/2.0.5.RELEASE/reference/html/howto-embedded-web-servers.html)
 - [Change the HTTP Port](https://docs.spring.io/spring-boot/docs/2.0.5.RELEASE/reference/html/howto-embedded-web-servers.html#howto-change-the-http-port)
 - [Use a Random Unassigned HTTP Port](https://docs.spring.io/spring-boot/docs/2.0.5.RELEASE/reference/html/howto-embedded-web-servers.html#howto-user-a-random-unassigned-http-port)
 
-### templates
+## Controller & Service
+
+- [Simulation Rest Controller](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/java/com/example/demo/SimulationRestController.java)
+- [Simulation Web Controller](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/java/com/example/demo/SimulationWebController.java)
+- [Simulation Service](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/java/com/example/demo/SimulationService.java)
+
+## Templates
 
 [simulaions.html](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/resources/templates/simulations.html)
 
