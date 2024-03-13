@@ -24,8 +24,8 @@
 
 ## Tech stack
 
-- Spring Boot
-- Thymeleaf
+- Spring Boot 3.2.3
+- Thymeleaf 3.1.2
 - Api Rest
 
 ## Model
@@ -35,11 +35,25 @@
 [simulation.java](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/java/com/example/demo/Simulation.java)
 
 
-`
+```java
+package com.example.demo;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor @AllArgsConstructor
+public class Simulation {
+
+    private String id;
+    private String createdAt;
+    private int time;
+    private String user;
+}
 
 
-
-`
+```
 
 
 # Screenshots running
