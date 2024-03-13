@@ -1,14 +1,27 @@
 Welcome to the simulations wiki!
 
-# Summary
-This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
+# Abstract
 
-This **Spring Boot application** serves as the server backend for a **React web application**. It establishes a communication channel between the frontend and backend, allowing the React web application to interact with the database and perform various operations. The backend utilizes **JPA (Java Persistence API)** repository for seamless interaction with the **H2 database**.
 
-By integrating with React, users can access dynamic content and functionalities provided by the backend, enhancing the overall user experience. The backend handles requests from the React frontend, processes data, and interacts with the database using JPA repository, ensuring data integrity and reliability.
+The integration of Spring Boot backend with React frontend and H2 database via JPA repository forms a cohesive and efficient web application framework.
 
-This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the decoupled nature of the frontend and backend components. Additionally, leveraging JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database. Overall, this integration of Spring Boot backend with React frontend and H2 database via JPA repository forms a cohesive and efficient web application framework.
+```mermaid
+flowchart LR
+ subgraph Front-end SPA WEB
+    ReactWeb <-- axios --> APIREST
+end
+subgraph Back-end Java EE
+APIREST <-- {enpoint} --> API-REST
+    API-REST <-- @RestController --> SpringBootServer
 
+    SpringBootServer <-- JPA --> Database((H2 Database))
+end
+    style ReactWeb stroke:#333,stroke-width:1px;
+    style APIREST fill:#61dbfb,stroke:#333,stroke-width:1px;
+    style API-REST fill:#61dbfb,stroke:#333,stroke-width:1px;
+    style SpringBootServer stroke:#333,stroke-width:1px;
+    style Database fill:#ffffff,stroke:#000000,stroke-width:1px;
+```
 
 # Code iterations
 
@@ -18,3 +31,13 @@ This architecture fosters a robust and scalable web application ecosystem, where
 | [GitHub code v0.2]()  | - | [project v0.2](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.2)  | |
 | [GitHub code v0.3]()  | - | [project v0.3](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)  | |
 
+# Summary
+This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
+
+This **Spring Boot application** serves as the server backend for a **React web application**. It establishes a communication channel between the frontend and backend, allowing the React web application to interact with the database and perform various operations. The backend utilizes **JPA (Java Persistence API)** repository for seamless interaction with the **H2 database**.
+
+By integrating with React, users can access dynamic content and functionalities provided by the backend, enhancing the overall user experience. The backend handles requests from the React frontend, processes data, and interacts with the database using JPA repository, ensuring data integrity and reliability.
+
+<mark>This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the **decoupled** nature of the frontend and backend components.</mark>
+
+Additionally, using JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database.
