@@ -85,15 +85,17 @@ server.port=8083
 
 [simulaions.html](https://github.com/AlbertProfe/simulations/blob/aa6160619d70a162ffc846c9c97d1cf3fac70ec8/src/main/resources/templates/simulations.html)
 
-# Screenshots running
+# Outputs & running
 
-## Web
+## Screenshots running
+
+### Web
 
 `http://localhost:8083/home`
 
 ![home rendered html on client](https://github.com/AlbertProfe/simulations/assets/20115148/40345cd5-8690-4ccd-b0b7-9bf7456c9cc2)
 
-## API rest
+### API rest
 
 `http://localhost:8083/simulations`
 
