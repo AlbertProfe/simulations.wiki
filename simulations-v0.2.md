@@ -120,6 +120,30 @@ spring.jpa.hibernate.ddl-auto=create
 
 In this version there are no templates, it is just a API Rest version
 
+
+# H2 database
+
+**H2 Database** is an open-source relational database management system (RDBMS) written in Java. It is designed to be fast, lightweight, and embeddable, making it suitable for development, testing, and small to medium-sized applications. H2 Database supports standard SQL syntax and provides features such as transactions, triggers, stored procedures, and more.
+
+One of the notable features of H2 Database is its ability to run in embedded mode, where it can be embedded within Java applications, allowing developers to create self-contained applications with an embedded database. Additionally, H2 Database supports in-memory databases, which are stored entirely in RAM, providing extremely fast read and write operations, albeit with data being volatile and not persisted beyond the lifetime of the application.
+
+**H2 Database is popular among developers for its simplicity, performance, and ease of integration, making it a preferred choice for projects requiring an embedded or lightweight database solution.**
+
+## Step-by-step open web console
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/fab5d0a8-64a0-439c-baba-09d851a92c4c)
+
+1. **URL**: Navigate to `http://localhost:8083/h2-console`.
+2. **Select H2 Embedded**: Choose the H2 embedded database option.
+3. **Driver Class and JDBC URL**: Use `org.h2.Driver` as the driver class and `jdbc:h2:mem:**your-hash**` as the JDBC URL.
+4. **Username and Password**: Enter `sa` as both the username and password.
+
+## H2 console
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/a9b37f36-dd41-4d1b-85b6-5395ddde4e58)
+
+
+
 # Outputs & Running 
 
 ## Screenshots
