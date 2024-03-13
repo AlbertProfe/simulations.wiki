@@ -1,5 +1,15 @@
 Welcome to the simulations wiki!
 
+# Summary
+This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
+
+This **Spring Boot application** serves as the server backend for a **React web application**. It establishes a communication channel between the frontend and backend, allowing the React web application to interact with the database and perform various operations. The backend utilizes **JPA (Java Persistence API)** repository for seamless interaction with the **H2 database**.
+
+By integrating with React, users can access dynamic content and functionalities provided by the backend, enhancing the overall user experience. The backend handles requests from the React frontend, processes data, and interacts with the database using JPA repository, ensuring data integrity and reliability.
+
+This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the decoupled nature of the frontend and backend components. Additionally, leveraging JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database. Overall, this integration of Spring Boot backend with React frontend and H2 database via JPA repository forms a cohesive and efficient web application framework.
+
+
 # Code iterations
 
 | Code Version | Commit | Project | Commit |
