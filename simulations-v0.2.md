@@ -42,9 +42,9 @@
 
 ## Model
 
-### `simulation` java class
+### `simulation` java `@Entity`
 
-[simulation java class](https://github.com/AlbertProfe/simulations/blob/9a2f6cd55a250bac4170a746bfef365080d01140/src/main/java/com/example/demo/Simulation.java)
+[simulation java `@Entity`](https://github.com/AlbertProfe/simulations/blob/9a2f6cd55a250bac4170a746bfef365080d01140/src/main/java/com/example/demo/Simulation.java)
 
 ```java
 package com.example.demo;
