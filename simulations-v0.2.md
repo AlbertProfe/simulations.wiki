@@ -69,7 +69,7 @@ public class Simulation {
 
 ### application.properties
 
-[application properties](a)
+[application properties](https://github.com/AlbertProfe/simulations/blob/9a2f6cd55a250bac4170a746bfef365080d01140/src/main/resources/application.properties)
 
 ```java
 
@@ -118,7 +118,7 @@ spring.jpa.hibernate.ddl-auto=create
 
 ## Templates
 
-
+- [simulations.html](https://github.com/AlbertProfe/simulations/blob/9a2f6cd55a250bac4170a746bfef365080d01140/src/main/resources/templates/simulations.html)
 
 
 # H2 database
@@ -157,6 +157,11 @@ Additionally, Spring Boot autoconfigures the H2 console, making it available at 
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/fab5d0a8-64a0-439c-baba-09d851a92c4c)
 
+
+### DDL
+
+[DDL](https://albertprofe.dev/springboot/sblab0-5.html#ddl)
+
 ## H2 console
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/a9b37f36-dd41-4d1b-85b6-5395ddde4e58)
@@ -166,7 +171,17 @@ Additionally, Spring Boot autoconfigures the H2 console, making it available at 
 
 ## Screenshots
 
+### H2 DB
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5abe76a8-0009-4583-ba3b-87164faf54bf)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/26cc5507-45f3-4f88-b908-8a924245a173)
+
+
 
 ### API rest
 
-`http://localhost:8083/simulations`
+`http://localhost:8089/api/v1/simulation/simulations`
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5f73fa4b-99d8-4fd6-b4b3-51d701c71a0e)
+
