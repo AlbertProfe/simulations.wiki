@@ -1,5 +1,5 @@
-[Home](https://github.com/AlbertProfe/simulations/wiki)
+**[Home](https://github.com/AlbertProfe/simulations/wiki)**
 
-[Create Project](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.1)
+**[Create Project](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.1)**
 
-[H2 DB](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.2)
+**[H2 DB](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.2)**
