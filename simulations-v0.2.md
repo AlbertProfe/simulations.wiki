@@ -44,7 +44,7 @@
 
 ### `simulation` java class
 
-[simulation java class](a)
+[simulation java class](https://github.com/AlbertProfe/simulations/blob/9a2f6cd55a250bac4170a746bfef365080d01140/src/main/java/com/example/demo/Simulation.java)
 
 ```java
 package com.example.demo;
@@ -55,6 +55,7 @@ import lombok.NoArgsConstructor;
 
 @Data
 @NoArgsConstructor @AllArgsConstructor
+@Entity
 public class Simulation {
 
     private String id;
