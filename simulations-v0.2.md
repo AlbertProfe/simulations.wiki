@@ -181,7 +181,14 @@ Additionally, Spring Boot autoconfigures the H2 console, making it available at 
 
 ### API rest
 
+First at all, you should **populate** your db table `simulations`:
+
+`http://localhost:8089/api/v1/simulation/populate`
+
+and then, fetch data:
+
 `http://localhost:8089/api/v1/simulation/simulations`
+
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5f73fa4b-99d8-4fd6-b4b3-51d701c71a0e)
 
