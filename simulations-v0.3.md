@@ -33,6 +33,9 @@ public class RunnerFillingDB implements ApplicationRunner {
 
 ## Rest Controller
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/0736f727-f04c-4881-a616-d7579b52990f)
+
+
 ```java
     package com.example.demo;
 
