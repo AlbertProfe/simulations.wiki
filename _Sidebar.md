@@ -4,4 +4,4 @@
 
 [**H2 DB Memory connection**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.2)
 
-[**Postman & CRUD**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)
+[**Postman & CRUD (Delete)**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)
