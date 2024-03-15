@@ -17,10 +17,6 @@ import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.stereotype.Component;
 
-import java.util.Date;
-import java.util.Locale;
-import java.util.UUID;
-
 @Component
 public class RunnerFillingDB implements ApplicationRunner {
     @Autowired
@@ -38,6 +34,20 @@ public class RunnerFillingDB implements ApplicationRunner {
 ## Rest Controller
 
 ```java
+    package com.example.demo;
+
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.web.bind.annotation.*;
+    import java.util.Optional;
+ 
+    @RestController
+    @RequestMapping("/api/v1/simulation/")
+    public class SimulationRestController {
+    
+    @Autowired
+    SimulationRepository simulationRepository;
+
+
     @DeleteMapping
     public String deleteSimulation(@RequestParam String id) {
 
@@ -53,7 +63,7 @@ public class RunnerFillingDB implements ApplicationRunner {
         } else return "id not found";
 
     }
-
+}
 
 ```
 
