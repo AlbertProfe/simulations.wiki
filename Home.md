@@ -36,6 +36,14 @@ end
 
 [API Rest documentation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
 
+# H2 database
+
+**H2 Database** is an open-source relational database management system (RDBMS) written in Java. It is designed to be fast, lightweight, and embeddable, making it suitable for development, testing, and small to medium-sized applications. H2 Database supports standard SQL syntax and provides features such as transactions, triggers, stored procedures, and more.
+
+One of the notable features of H2 Database is its ability to run in embedded mode, where it can be embedded within Java applications, allowing developers to create self-contained applications with an embedded database. Additionally, H2 Database supports in-memory databases, which are stored entirely in RAM, providing extremely fast read and write operations, albeit with data being volatile and not persisted beyond the lifetime of the application.
+
+**H2 Database is popular among developers for its simplicity, performance, and ease of integration, making it a preferred choice for projects requiring an embedded or lightweight database solution.**
+
 # Summary
 This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
 
