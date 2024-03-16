@@ -38,6 +38,15 @@ end
 
 # H2 database
 
+[H2 db](https://www.h2database.com/html/main.html)
+
+H2, the Java SQL database. The main features of H2 are:
+
+- Very fast, open source, **JDBC API**
+- Embedded and server modes; **in-memory databases**
+- **Browser based** Console application
+- **Small footprint**: around 2.5 MB jar file size
+
 **H2 Database** is an open-source relational database management system (RDBMS) written in Java. It is designed to be fast, lightweight, and embeddable, making it suitable for development, testing, and small to medium-sized applications. H2 Database supports standard SQL syntax and provides features such as transactions, triggers, stored procedures, and more.
 
 One of the notable features of H2 Database is its ability to run in embedded mode, where it can be embedded within Java applications, allowing developers to create self-contained applications with an embedded database. Additionally, H2 Database supports in-memory databases, which are stored entirely in RAM, providing extremely fast read and write operations, albeit with data being volatile and not persisted beyond the lifetime of the application.
