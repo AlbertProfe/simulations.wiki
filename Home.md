@@ -38,7 +38,9 @@ end
 
 # H2 database
 
-[H2 db](https://www.h2database.com/html/main.html)
+- [H2 db](https://www.h2database.com/html/main.html)
+- [H2 commands dialect](https://www.h2database.com/html/commands.html)
+- [H2 tutorial](https://www.h2database.com/html/tutorial.html)
 
 H2, the Java SQL database. The main features of H2 are:
 
