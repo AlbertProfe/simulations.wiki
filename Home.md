@@ -32,6 +32,10 @@ end
 | [GitHub code v0.3](https://github.com/AlbertProfe/simulations/tree/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf)  | CRUD operations API Rest (delete) & Postman | [project v0.3](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)  | [726baf](https://github.com/AlbertProfe/simulations/commit/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf) |
 | [GitHub code v0.4]()  | All CRUD operations API Rest  | [project v0.4](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  | [11111]() |
 
+# API Rest
+
+[API Rest documentation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
+
 # Summary
 This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
 
