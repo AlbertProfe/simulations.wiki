@@ -136,7 +136,12 @@ public class Simulation {
 
 # Output
 
-`SELECT * FROM PLAYER` 
+## H2 console
+
+`http://localhost:8089/h2-console/`
+
+`SELECT * FROM PLAYER`
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/2b5c942b-6167-4e5f-9367-71283ad04b4d)
 
 
