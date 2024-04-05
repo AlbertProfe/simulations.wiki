@@ -3,6 +3,36 @@
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/21ab2787-db2d-43dd-83fb-42b62f849c66)
 
+# POM
+
+[pom.xml](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/pom.xml)
+
+# DataBase configuration
+
+**datasource**
+
+[application.properties](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/resources/application.properties)
+
+```java
+server.port=8089
+
+#H2 DATASOURCE
+spring.datasource.url=jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2
+spring.datasource.username=sa
+spring.datasource.password=
+spring.datasource.driver-class-name=org.h2.Driver
+
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.H2Dialect
+
+#DDL
+spring.jpa.hibernate.ddl-auto=create-drop
+
+```
+
+# Populate DB with fake data
+
+[RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
+
 # JPA @OneToMany bidirectional
 
 ## Entities
