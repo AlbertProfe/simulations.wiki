@@ -31,6 +31,9 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## CRUD Repository
 
+[PlayerRepository](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/repository/PlayerRepository.java)
+[SimulationRepository](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/repository/SimulationRepository.java)
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/87d1537c-5653-41ee-941c-8d0741062f1d)
 
 
