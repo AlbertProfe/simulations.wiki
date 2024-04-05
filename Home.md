@@ -30,10 +30,10 @@ end
 | [GitHub code v0.1](https://github.com/AlbertProfe/simulations/tree/aa6160619d70a162ffc846c9c97d1cf3fac70ec8)  | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service | [project v0.1](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.1)   |  [aa6160](https://github.com/AlbertProfe/simulations/commit/aa6160619d70a162ffc846c9c97d1cf3fac70ec8) |
 | [GitHub code v0.2](https://github.com/AlbertProfe/simulations/tree/9a2f6cd55a250bac4170a746bfef365080d01140)  | @Controller with `populate `method & **H2 db memo** | [project v0.2](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.2)  | [9a2f6cd](https://github.com/AlbertProfe/simulations/commit/9a2f6cd55a250bac4170a746bfef365080d01140)  |
 | [GitHub code v0.3](https://github.com/AlbertProfe/simulations/tree/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf)  | CRUD operations API Rest (**read/delete**) & Postman | [project v0.3](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)  | [726baf](https://github.com/AlbertProfe/simulations/commit/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf) |
-| [GitHub code v0.4.0]()  | All CRUD operations API Rest `simulation` with `@OneToMany` bidirectional `player`-`user` & **Domains-packages**  | [project v0.4](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  |  |
-|   | `player` **not assigned** to `simulation` on DB  |   | [18db309](https://github.com/AlbertProfe/simulations/tree/18db309ef916d00adb0fae97e9c1c4aff51d6d2e) |
-|  | `player` **assigned** properly to `simulation` on DB  |   | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
-| [GitHub code v0.6]()  | - | [project v0.6](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  | [11111]() |
+|   | All CRUD operations API Rest `simulation` with `@OneToMany` bidirectional `player`-`user` & **Domains-packages**  |  [project v0.4](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  |  |
+| [project v0.4.0](https://github.com/AlbertProfe/simulations/tree/18db309ef916d00adb0fae97e9c1c4aff51d6d2e)  | `player` **not assigned** to `simulation` on DB  |   | [18db309](https://github.com/AlbertProfe/simulations/commit/18db309ef916d00adb0fae97e9c1c4aff51d6d2e) |
+| [project v0.4.1](https://github.com/AlbertProfe/simulations/tree/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) | `player` **assigned** properly to `simulation` on DB  |   | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
+
 
 # API Rest
 
