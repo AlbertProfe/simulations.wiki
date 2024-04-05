@@ -3,6 +3,106 @@
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/21ab2787-db2d-43dd-83fb-42b62f849c66)
 
+# JPA @OneToMany bidirectional
+
+## Entities
+
+Annotations:
+
+*   @OneToMany
+*   @ManyToMany
+*   @JoinColumn
+
+
+### Player
+
+``` java
+package com.example.demo.model;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.util.ArrayList;
+import java.util.List;
+
+
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Player {
+
+    @Id
+    private String id;
+    private String player;
+    private int age;
+    private boolean active;
+
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Simulation> simulations = new ArrayList<>();
+
+    public void addSimulation(Simulation simulation) {
+        this.getSimulations().add(simulation);
+        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
+        simulation.setPlayer(this);
+    }
+}
+
+```
+
+### Simulation
+
+```java
+package com.example.demo.model;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor @AllArgsConstructor
+@Entity
+public class Simulation {
+
+    @Id
+    private String id;
+    private String createdAt;
+    private int timeElapsed;
+    @JsonIgnore
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name="PLAYER_FK")
+    private Player player;
+
+
+}
+
+```
+
 # Fake data for `simulation` object
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/03fb2e05-4cf1-4c33-b912-88f7ae03a4f8)
+
+# Output
+
+`SELECT * FROM PLAYER` 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/2b5c942b-6167-4e5f-9367-71283ad04b4d)
+
+
+`SELECT * FROM SIMULATION `
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/93de64c3-4c43-41be-8e70-9acdbb9c2747)
+
+
+## Postman API Rest
+
+`http://localhost:8089/api/v1/player/players`
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5a416a22-615c-49be-9c52-8d9e0f051bac)
+
+
