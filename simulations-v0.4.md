@@ -41,6 +41,9 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 [RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
+* [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
+* [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
+
 # JPA @OneToMany bidirectional
 
 ## Entities
