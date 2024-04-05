@@ -65,6 +65,9 @@ Annotations:
 
 ### Player
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/84fcc447-0a28-4374-b0d0-525bcfccb2c1)
+
+
 ``` java
 package com.example.demo.model;
 
@@ -104,6 +107,9 @@ public class Player {
 ```
 
 ### Simulation
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/bc39cf17-1a47-4236-942a-94b83717f701)
+
 
 ```java
 package com.example.demo.model;
