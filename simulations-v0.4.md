@@ -29,6 +29,11 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ```
 
+## CRUD Repository
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/87d1537c-5653-41ee-941c-8d0741062f1d)
+
+
 # Populate DB with fake data
 
 [RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
