@@ -72,7 +72,11 @@ spring.jpa.hibernate.ddl-auto=create-drop
 * [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
 * [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
 
-We need to **assign** player to simulation related to `@ManyToOne` relationship. When `JPA` writes objects to DB table/columns, in `simulation` table there must be the `id` from `player` as **Foreign Key**.
+We need to **assign** player to simulation related to `@ManyToOne` relationship (the _many_ side). When `JPA` writes objects to DB table/columns, there must be the `id` from `player` as **Foreign Key** in `simulation` table.
+
+`simulation` table must have a column with the **Foreign Key** from `playe`r: `PLAYER_FK`
+
+In **Java** `player` is an object. In **DB**, `simulation` table, `player` is an `id` (`PLAYER_FK`), `player` id as a **Foreign Key** 
 
 ```java
 public void populate() {
@@ -200,7 +204,6 @@ public class Simulation {
 }
 
 ```
-
 
 # Output
 
