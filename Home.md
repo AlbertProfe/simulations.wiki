@@ -36,7 +36,7 @@ end
 | [project v0.4](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  | All CRUD operations API Rest `simulation` with `@OneToMany` bidirectional `player`-`user` & **Domains-packages**  |    |  |
 |  | `simulation` has a `String` `player`, **it is not an object**. So,`player` **is not assigned** to `simulation` on DB  | [GitHub code v0.4.0](https://github.com/AlbertProfe/simulations/tree/18db309ef916d00adb0fae97e9c1c4aff51d6d2e)   | [18db309](https://github.com/AlbertProfe/simulations/commit/18db309ef916d00adb0fae97e9c1c4aff51d6d2e) |
 |  | `player` **assigned** properly to `simulation` on DB  |  [GitHub code v0.4.1](https://github.com/AlbertProfe/simulations/tree/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
-|  | `player`: @OneToMany(mappedBy = "**player**", cascade = CascadeType.ALL)   |  [GitHub code v0.4.2](https://github.com/AlbertProfe/simulations/tree/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) | [db3334f](https://github.com/AlbertProfe/simulations/commit/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) |
+|  | classs `player`: `simulations` list @OneToMany(mappedBy = "**player**", cascade = CascadeType.ALL)   |  [GitHub code v0.4.2](https://github.com/AlbertProfe/simulations/tree/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) | [db3334f](https://github.com/AlbertProfe/simulations/commit/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) |
 
 # API Rest
 
