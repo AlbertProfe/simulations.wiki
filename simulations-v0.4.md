@@ -55,11 +55,11 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## Populate DB with fake data
 
-### Fake data for `simulation` object
+**Fake data for `simulation` object**
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/03fb2e05-4cf1-4c33-b912-88f7ae03a4f8)
 
-### Command line runner
+## Command line runner
  
 **Runner**
 
@@ -67,7 +67,7 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## Service to Populate DB
 
-### Player & Simulation
+**Player & Simulation**
 
 * [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
 * [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
