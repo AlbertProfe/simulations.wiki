@@ -72,6 +72,37 @@ spring.jpa.hibernate.ddl-auto=create-drop
 * [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
 * [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
 
+We need to **assign** player to simulation related to `@ManyToOne` relationship. When `JPA` writes objects to DB table/columns, in `simulation` table there must be the `id` from `player` as **Foreign Key**.
+
+```java
+public void populate() {
+
+        // locale in english
+        Faker faker = new Faker(new Locale("en-GB"));
+        List<Simulation> simulations;
+        // ref variable creation UUID
+        String uniqueID;
+
+        for (int i = 0; i <10 ; i++ ){
+
+            uniqueID = UUID.randomUUID().toString();
+            Player player =  new Player();
+            player.setId(uniqueID);
+            player.setActive(true);
+            player.setPlayer( faker.artist().name());
+            player.setAge(faker.number().numberBetween(10, 100));
+
+            simulations = simulationService.createFakeSimulations();
+
+            for (int j = 0; j <10 ; j++ ) {
+                player.addSimulation(simulations.get(j));
+            }
+            playerRepository.save(player);
+
+        }
+}
+```
+
 # Controller
 
 ## Rest Controller
