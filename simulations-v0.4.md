@@ -21,7 +21,9 @@
 </dependency>
 ```
 
-# DataBase configuration: H2 in-memory
+# DataBase 
+
+## H2 in-memory configuration
 
 **datasource**
 
@@ -51,13 +53,15 @@ spring.jpa.hibernate.ddl-auto=create-drop
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/87d1537c-5653-41ee-941c-8d0741062f1d)
 
 
-# Populate DB with fake data
+## Populate DB with fake data
 
-## Fake data for `simulation` object
+### Fake data for `simulation` object
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/03fb2e05-4cf1-4c33-b912-88f7ae03a4f8)
 
-## Runner
+### Command line runner
+ 
+**Runner**
 
 [RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
@@ -66,7 +70,18 @@ spring.jpa.hibernate.ddl-auto=create-drop
 * [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
 * [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
 
-# JPA @OneToMany bidirectional
+# Controller
+
+## Rest Controller
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/fbd33061-cbfb-4eb2-b598-50436c28a275)
+
+* [Player Rest Controller](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/PlayerRestController.java)
+* [Simulation RestController](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/SimulationRestController.java)
+
+# Model
+
+## JPA @OneToMany bidirectional
 
 ## Entities
 
