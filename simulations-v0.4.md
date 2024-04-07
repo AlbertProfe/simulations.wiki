@@ -24,7 +24,7 @@
 
 ## JPA @OneToMany bidirectional
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/2b3835d0-8187-44f2-ad21-f96f9afc3c5c)
+<img src="https://github.com/AlbertProfe/simulations/assets/20115148/2b3835d0-8187-44f2-ad21-f96f9afc3c5c" width=350>
 
 ## Entities
 
