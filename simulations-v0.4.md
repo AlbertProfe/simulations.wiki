@@ -20,6 +20,96 @@
 	<artifactId>spring-boot-starter-data-jpa</artifactId>
 </dependency>
 ```
+# Model
+
+## JPA @OneToMany bidirectional
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/2b3835d0-8187-44f2-ad21-f96f9afc3c5c)
+
+## Entities
+
+Annotations:
+
+*   @OneToMany
+*   @ManyToMany
+*   @JoinColumn
+
+
+### Player
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/84fcc447-0a28-4374-b0d0-525bcfccb2c1)
+
+
+``` java
+package com.example.demo.model;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.util.ArrayList;
+import java.util.List;
+
+
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Player {
+
+    @Id
+    private String id;
+    private String player;
+    private int age;
+    private boolean active;
+
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Simulation> simulations = new ArrayList<>();
+
+    public void addSimulation(Simulation simulation) {
+        this.getSimulations().add(simulation);
+        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
+        simulation.setPlayer(this);
+    }
+}
+
+```
+
+### Simulation
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/bc39cf17-1a47-4236-942a-94b83717f701)
+
+
+```java
+package com.example.demo.model;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor @AllArgsConstructor
+@Entity
+public class Simulation {
+
+    @Id
+    private String id;
+    private String createdAt;
+    private int timeElapsed;
+    @JsonIgnore
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name="PLAYER_FK")
+    private Player player;
+
+
+}
+
+
 
 # DataBase 
 
@@ -116,92 +206,6 @@ public void populate() {
 * [Player Rest Controller](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/PlayerRestController.java)
 * [Simulation RestController](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/SimulationRestController.java)
 
-# Model
-
-## JPA @OneToMany bidirectional
-
-## Entities
-
-Annotations:
-
-*   @OneToMany
-*   @ManyToMany
-*   @JoinColumn
-
-
-### Player
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/84fcc447-0a28-4374-b0d0-525bcfccb2c1)
-
-
-``` java
-package com.example.demo.model;
-
-import jakarta.persistence.CascadeType;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.OneToMany;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import java.util.ArrayList;
-import java.util.List;
-
-
-@Entity
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
-public class Player {
-
-    @Id
-    private String id;
-    private String player;
-    private int age;
-    private boolean active;
-
-    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
-    private List<Simulation> simulations = new ArrayList<>();
-
-    public void addSimulation(Simulation simulation) {
-        this.getSimulations().add(simulation);
-        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
-        simulation.setPlayer(this);
-    }
-}
-
-```
-
-### Simulation
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/bc39cf17-1a47-4236-942a-94b83717f701)
-
-
-```java
-package com.example.demo.model;
-
-import com.fasterxml.jackson.annotation.JsonIgnore;
-import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-
-@Data
-@NoArgsConstructor @AllArgsConstructor
-@Entity
-public class Simulation {
-
-    @Id
-    private String id;
-    private String createdAt;
-    private int timeElapsed;
-    @JsonIgnore
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name="PLAYER_FK")
-    private Player player;
-
-
-}
 
 ```
 
