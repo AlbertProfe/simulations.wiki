@@ -1,7 +1,7 @@
 
 # Project structure
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/d06748eb-8d00-4bbe-8fdd-e3dd55cbc7bc)
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/21ab2787-db2d-43dd-83fb-42b62f849c66)
 
 # POM
 
@@ -25,7 +25,6 @@
 
 ## JPA @OneToMany bidirectional
 
-<img src="https://github.com/AlbertProfe/simulations/assets/20115148/2b3835d0-8187-44f2-ad21-f96f9afc3c5c" width=350>
 
 ## Entities
 
@@ -80,9 +79,9 @@ public class Player {
 
 ```
 
-### Simulation
+### Subscription
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/bc39cf17-1a47-4236-942a-94b83717f701)
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/61714998-a7dd-4957-aaa5-95c5f00b5217)
 
 
 ```java
@@ -97,20 +96,18 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor @AllArgsConstructor
 @Entity
-public class Simulation {
+public class Subscription {
 
     @Id
     private String id;
-    private String createdAt;
-    private int timeElapsed;
+    private String subscriptionStartedAt;
+    private Boolean subscriptionActive;
+    private String payment;
     @JsonIgnore
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name="PLAYER_FK")
     private Player player;
-
-
 }
-
 ```
 
 # DataBase 
@@ -140,16 +137,20 @@ spring.jpa.hibernate.ddl-auto=create-drop
 ## CRUD Repository
 
 * [PlayerRepository](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/repository/PlayerRepository.java)
-* [SimulationRepository](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/repository/SimulationRepository.java)
+* [SubscriptionRepository](https://github.com/AlbertProfe/simulations/blob/ad9ed6550d69746d4039a66c3f918123dfbbd93a/src/main/java/com/example/demo/repository/SubscriptionRepository.java)
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/87d1537c-5653-41ee-941c-8d0741062f1d)
+```java
+package com.example.demo.repository;
 
+import com.example.demo.model.Subscription;
+import org.springframework.data.repository.CrudRepository;
+
+public interface SubscriptionRepository extends CrudRepository<Subscription, String> {}
+```
 
 ## Populate DB with fake data
 
-**Fake data for `simulation` object**
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/03fb2e05-4cf1-4c33-b912-88f7ae03a4f8)
+**Fake data for `subscription` object**
 
 ## Command line runner
  
@@ -159,54 +160,19 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## Service to Populate DB
 
-**Player & Simulation**
+**Player & Subscription**
 
-* [PlayerService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/PlayerService.java)
-* [SimulationService](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/service/SimulationService.java)
+* [PlayerService](https://github.com/AlbertProfe/simulations/blob/ad9ed6550d69746d4039a66c3f918123dfbbd93a/src/main/java/com/example/demo/service/PlayerService.java)
+* [SubscriptonService](https://github.com/AlbertProfe/simulations/blob/ad9ed6550d69746d4039a66c3f918123dfbbd93a/src/main/java/com/example/demo/service/SubscriptionService.java)
 
-We need to **assign** player to simulation related to `@ManyToOne` relationship (the _many_ side). When `JPA` writes objects to DB table/columns, there must be the `id` from `player` as **Foreign Key** in `simulation` table.
 
-`simulation` table must have a column with the **Foreign Key** from `playe`r: `PLAYER_FK`
-
-In **Java** `player` is an object. In **DB**, `simulation` table, `player` is an `id` (`PLAYER_FK`), `player` id as a **Foreign Key** 
-
-```java
-public void populate() {
-
-        // locale in english
-        Faker faker = new Faker(new Locale("en-GB"));
-        List<Simulation> simulations;
-        // ref variable creation UUID
-        String uniqueID;
-
-        for (int i = 0; i <10 ; i++ ){
-
-            uniqueID = UUID.randomUUID().toString();
-            Player player =  new Player();
-            player.setId(uniqueID);
-            player.setActive(true);
-            player.setPlayer( faker.artist().name());
-            player.setAge(faker.number().numberBetween(10, 100));
-
-            simulations = simulationService.createFakeSimulations();
-
-            for (int j = 0; j <10 ; j++ ) {
-                player.addSimulation(simulations.get(j));
-            }
-            playerRepository.save(player);
-
-        }
-}
-```
 
 # Controller
 
 ## Rest Controller
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/fbd33061-cbfb-4eb2-b598-50436c28a275)
-
 * [Player Rest Controller](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/PlayerRestController.java)
-* [Simulation RestController](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/controller/SimulationRestController.java)
+* [Subscription RestController](https://github.com/AlbertProfe/simulations/blob/ad9ed6550d69746d4039a66c3f918123dfbbd93a/src/main/java/com/example/demo/controller/SubscriptionRestController.java)
 
 
 
@@ -216,20 +182,16 @@ public void populate() {
 
 `http://localhost:8089/h2-console/`
 
-`SELECT * FROM PLAYER`
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/2b5c942b-6167-4e5f-9367-71283ad04b4d)
-
-
-`SELECT * FROM SIMULATION `
-
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/93de64c3-4c43-41be-8e70-9acdbb9c2747)
-
 
 ## Postman API Rest
 
+[postman api docs simulation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
+
 `http://localhost:8089/api/v1/player/players`
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/5a416a22-615c-49be-9c52-8d9e0f051bac)
+`http://localhost:8089/api/v1/subscription/subscriptios`
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/0db6c450-549c-4610-9891-2349f1c368dc)
+
 
 
