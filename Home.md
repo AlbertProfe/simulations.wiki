@@ -37,7 +37,7 @@ end
 |  | `simulation` has a `String` `player`, **it is not an object**. So,`player` **is not assigned** to `simulation` on DB  | [GitHub code v0.4.0](https://github.com/AlbertProfe/simulations/tree/18db309ef916d00adb0fae97e9c1c4aff51d6d2e)   | [18db309](https://github.com/AlbertProfe/simulations/commit/18db309ef916d00adb0fae97e9c1c4aff51d6d2e) |
 |  | `player` **assigned** properly to `simulation` on DB  |  [GitHub code v0.4.1](https://github.com/AlbertProfe/simulations/tree/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
 |  | classs `player`: `simulations` list @OneToMany(mappedBy = "**player**", cascade = CascadeType.ALL)   |  [GitHub code v0.4.2](https://github.com/AlbertProfe/simulations/tree/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) | [db3334f](https://github.com/AlbertProfe/simulations/commit/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) |
-| [project v0.5](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)   | adding **pull-request** `subscription` domain| [GitHub code v0.5](https://github.com/AlbertProfe/simulations/tree/ad9ed6550d69746d4039a66c3f918123dfbbd93a)  | [ad9ed65](https://github.com/AlbertProfe/simulations/commit/ad9ed6550d69746d4039a66c3f918123dfbbd93a) |
+| [project v0.5](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.5)   | adding **pull-request** `subscription` domain| [GitHub code v0.5](https://github.com/AlbertProfe/simulations/tree/ad9ed6550d69746d4039a66c3f918123dfbbd93a)  | [ad9ed65](https://github.com/AlbertProfe/simulations/commit/ad9ed6550d69746d4039a66c3f918123dfbbd93a) |
 
 # API Rest
 
