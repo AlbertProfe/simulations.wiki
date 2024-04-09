@@ -44,17 +44,7 @@ Annotations:
 
 ``` java
 package com.example.demo.model;
-
-import jakarta.persistence.CascadeType;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.OneToMany;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-import java.util.ArrayList;
-import java.util.List;
-
+//.. imports
 
 @Entity
 @Data
@@ -71,12 +61,23 @@ public class Player {
     @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
     private List<Simulation> simulations = new ArrayList<>();
 
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Subscription> subscriptions = new ArrayList<>();
+
     public void addSimulation(Simulation simulation) {
         this.getSimulations().add(simulation);
-        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
+        //if (simulation.getPlayer() != null) simulation.getPlayer().getSimulations().remove(simulation);
         simulation.setPlayer(this);
     }
+
+    public void addSubscription(Subscription subscription) {
+        this.getSubscriptions().add(subscription);
+        //if (subscription.getgetPlayer() != null) subscription.getPlayer().getSubscriptions().remove(subscription);
+        subscription.setPlayer(this);
+    }
 }
+
+
 
 ```
 
