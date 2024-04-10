@@ -9,3 +9,5 @@
 [Postman & All CRUD **simulation**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)
 
 [Postman & All CRUD **subscription**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.5)
+
+[Postman & All CRUD **payment/card**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.6)
