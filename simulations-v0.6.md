@@ -26,9 +26,7 @@ to-do
 
 ## JPA @OneToMany bidirectional
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/dbd1433d-9a4e-4d38-9796-77995e654ba4)
-
-
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/9aea9731-c1d1-4391-aee3-a444b8a54928)
 
 ## Entities
 
@@ -39,11 +37,9 @@ Annotations:
 * `@JoinColumn`: Customizes join column. Example: Specifies foreign key column in @ManyToOne or @OneToOne relationships. Annotation: @JoinColumn(name = "PLAYER_FK").
 * `@JsonIgnore`: Excludes field from serialization/deserialization. Example: Hides sensitive or irrelevant data in JSON responses. Annotation: @JsonIgnore.
 
-
 ### Player
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/84fcc447-0a28-4374-b0d0-525bcfccb2c1)
-
 
 ``` java
 package com.example.demo.model;
