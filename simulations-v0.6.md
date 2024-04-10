@@ -65,6 +65,12 @@ public class Player {
     @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
     private List<Subscription> subscriptions = new ArrayList<>();
 
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Payment> payments = new ArrayList<>();
+
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Card> cards = new ArrayList<>();
+
     public void addSimulation(Simulation simulation) {
         this.getSimulations().add(simulation);
         //if (simulation.getPlayer() != null) simulation.getPlayer().getSimulations().remove(simulation);
@@ -76,6 +82,17 @@ public class Player {
         //if (subscription.getgetPlayer() != null) subscription.getPlayer().getSubscriptions().remove(subscription);
         subscription.setPlayer(this);
     }
+
+    public void addPayment(Payment payment) {
+        this.getPayments().add(payment);
+        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
+        payment.setPlayer(this);
+    }
+
+    public void addCard(Card card) {
+        this.getCards().add(card);
+        card.setPlayer(this);
+    }
 }
 
 
@@ -84,8 +101,36 @@ public class Player {
 
 ### Payment
 
+```java
+package com.example.demo.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.util.Date;
 
+@Data
+@NoArgsConstructor @AllArgsConstructor
+@Entity
+public class Payment {
+
+    @Id
+    private String id;
+    private String date;
+    private double cost;
+    private String concept;
+    private boolean isPaid;
+
+    @JsonIgnore
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name="PLAYER_FK")
+    private Player player;
+
+}
+```
+### Card
 
 ```java
 package com.example.demo.model;
@@ -99,17 +144,19 @@ import lombok.NoArgsConstructor;
 @Data
 @NoArgsConstructor @AllArgsConstructor
 @Entity
-public class Subscription {
+public class Card {
 
     @Id
     private String id;
-    private String subscriptionStartedAt;
-    private Boolean subscriptionActive;
-    private String payment;
+    private int numberOfCard;
+    private int maxCredit;
+    private int expDate;
+    private boolean active;
     @JsonIgnore
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name="PLAYER_FK")
     private Player player;
+
 }
 ```
 
