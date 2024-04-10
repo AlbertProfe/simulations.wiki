@@ -26,6 +26,7 @@ to-do
 
 ## JPA @OneToMany bidirectional
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/dbd1433d-9a4e-4d38-9796-77995e654ba4)
 
 
 
