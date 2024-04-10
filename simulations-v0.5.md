@@ -1,6 +1,12 @@
+# Pull-request to add `subscription` domain
+
+
+- [Merge pull request #1 from sergijmejia/master](https://github.com/AlbertProfe/simulations/commit/ad9ed6550d69746d4039a66c3f918123dfbbd93a) by [Sergio Mejia](https://github.com/AlbertProfe/simulations/commits?author=sergijmejia)
+- pull-request **without conflict**: [Subscription added #1 merged](https://github.com/AlbertProfe/simulations/pull/1)
 
 # Project structure
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/d06748eb-8d00-4bbe-8fdd-e3dd55cbc7bc)
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/63fe7f7e-bcd2-4f94-b492-c9843b76c5a5)
 
 
 # POM
