@@ -1,5 +1,24 @@
 # Pull-request (2) to add `payment/card` domain
 
+- [card domain pull-request](https://github.com/AlbertProfe/simulations/pull/4) by [Olga Savastova](https://github.com/savasto)
+- [payment domain pull-request](https://github.com/AlbertProfe/simulations/pull/3) by [Catherine](https://github.com/Cath2Bcn)
+
+## Conflicts
+
+### Card
+
+[savasto](https://github.com/savasto) wants to merge 2 commits into [AlbertProfe:master](https://github.com/AlbertProfe/simulations/tree/master) from [savasto:master](https://github.com/savasto/simulations/tree/master)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/e3f35d54-5958-4e51-92eb-ddbac455a97b)
+
+### Payment
+
+[Cath2Bcn](https://github.com/Cath2Bcn) wants to merge 2 commits into [AlbertProfe:master](https://github.com/AlbertProfe/simulations/tree/master) from [Cath2Bcn:master](https://github.com/Cath2Bcn/Simulations/tree/master)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/7f6944fa-e043-4545-a7e1-2a31108503b1)
+
+
+
 # Project structure
 
 to-do
