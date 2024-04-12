@@ -71,7 +71,7 @@ Annotations:
 
 ### Player
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/84fcc447-0a28-4374-b0d0-525bcfccb2c1)
+![image]()
 
 ``` java
 package com.example.demo.model;
@@ -129,7 +129,7 @@ public class Player {
 
 ```
 
-### Payment
+### Social
 
 ```java
 package com.example.demo.model;
@@ -144,14 +144,11 @@ import java.util.Date;
 @Data
 @NoArgsConstructor @AllArgsConstructor
 @Entity
-public class Payment {
+public class Social {
 
     @Id
     private String id;
-    private String date;
-    private double cost;
-    private String concept;
-    private boolean isPaid;
+    
 
     @JsonIgnore
     @ManyToOne(fetch = FetchType.LAZY)
@@ -160,35 +157,7 @@ public class Payment {
 
 }
 ```
-### Card
 
-```java
-package com.example.demo.model;
-
-import com.fasterxml.jackson.annotation.JsonIgnore;
-import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-
-@Data
-@NoArgsConstructor @AllArgsConstructor
-@Entity
-public class Card {
-
-    @Id
-    private String id;
-    private int numberOfCard;
-    private int maxCredit;
-    private int expDate;
-    private boolean active;
-    @JsonIgnore
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name="PLAYER_FK")
-    private Player player;
-
-}
-```
 
 # DataBase 
 
@@ -217,29 +186,22 @@ spring.jpa.hibernate.ddl-auto=create-drop
 ## CRUD Repository
 
 * [PlayerRepository]()
-* [PaymentRepository]()
-* [CardRepository]()
+* [SocialRepository]()
+
 
 ```java
 package com.example.demo.repository;
 
-import com.example.demo.model.Payment;
+import com.example.demo.model.Social;
 import org.springframework.data.repository.CrudRepository;
 
-public interface PaymentRepository extends CrudRepository<Payment, String> {}
+public interface SocialRepository extends CrudRepository<Social, String> {}
 ```
-```java
-package com.example.demo.repository;
 
-import com.example.demo.model.Card;
-import org.springframework.data.repository.CrudRepository;
-
-public interface CardRepository extends CrudRepository<Card, String> {}
-```
 
 ## Populate DB with fake data
 
-**Fake data for `subscription` object**
+**Fake data for `social` object**
 
 ## Command line runner
  
@@ -249,11 +211,11 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 
 ## Service to Populate DB
 
-**Player & Payment/Card**
+**Player & Social**
 
 * [PlayerService]()
-* [PaymentService]()
-* [CardService]()
+* [SocialService]()
+
 
 
 # Controller
@@ -261,8 +223,8 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 ## Rest Controller
 
 * [Player Rest Controller]()
-* [Payment Rest Controller]()
-* [Card Rest Controller]()
+* [Social Rest Controller]()
+
 
 
 
@@ -279,7 +241,7 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 
 `http://localhost:8089/api/v1/player/players`
 
-`http://localhost:8089/api/v1/payment/payments`
+`http://localhost:8089/api/v1/social/socials`
 
 to-do image
 
