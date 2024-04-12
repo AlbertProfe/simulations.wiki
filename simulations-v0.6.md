@@ -211,9 +211,9 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## CRUD Repository
 
-* [PlayerRepository]()
-* [PaymentRepository]()
-* [CardRepository]()
+* [PlayerRepository](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/repository/PlayerRepository.java)
+* [PaymentRepository](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/repository/PaymentRepository.java)
+* [CardRepository](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/repository/CardRepository.java)
 
 ```java
 package com.example.demo.repository;
@@ -255,9 +255,9 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 
 ## Rest Controller
 
-* [Player Rest Controller]()
-* [Payment Rest Controller]()
-* [Card Rest Controller]()
+* [Player Rest Controller](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/service/PlayerService.java)
+* [Payment Rest Controller](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/service/PaymentService.java)
+* [Card Rest Controller](https://github.com/AlbertProfe/simulations/blob/780867daec7a4bdffc709f991795bc8c7c824529/src/main/java/com/example/demo/service/CardService.java)
 
 
 
@@ -279,6 +279,11 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 `http://localhost:8089/api/v1/card/cards`
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/8c664b4b-1251-41cc-ac6c-89b4708ebe4c)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/8c9648aa-46a5-496d-8590-fd6e201fb1c1)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/6b432d3b-d21b-4fee-8b1e-146a9c0057da)
+
 
 
 
