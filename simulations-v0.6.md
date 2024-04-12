@@ -29,7 +29,7 @@ Use the [web editor](https://github.com/AlbertProfe/simulations/pull/3/conflicts
 
 # Project structure
 
-to-do
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/74b19626-3998-4998-9a84-a8de0d998cdc)
 
 # POM
 
@@ -276,7 +276,9 @@ public interface CardRepository extends CrudRepository<Card, String> {}
 
 `http://localhost:8089/api/v1/payment/payments`
 
-to-do image
+`http://localhost:8089/api/v1/card/cards`
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/8c664b4b-1251-41cc-ac6c-89b4708ebe4c)
 
 
 
