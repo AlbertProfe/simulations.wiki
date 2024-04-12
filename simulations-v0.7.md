@@ -77,7 +77,7 @@ Annotations:
 
 ### Player
 
-![image]()
+
 
 ``` java
 package com.example.demo.model;
