@@ -31,9 +31,9 @@ git fetch --all --prune
 git merge origin master
 
 ```
-## local repo
+## remote repo
 
-local repo by [enchufin](https://github.com/enchufin/simulations) where there is the `social` domain done
+repo by [enchufin](https://github.com/enchufin/simulations) where there is the `social` domain done
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/80a4876e-74d1-4c7d-921e-fa33d200a72e)
 
