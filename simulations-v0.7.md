@@ -33,9 +33,18 @@ git merge origin master
 ```
 ## remote repo
 
-repo by [enchufin](https://github.com/enchufin/simulations) where there is the `social` domain done
+repo by [enchufin](https://github.com/enchufin/simulations) with the `social` domain done and ready to add upstream.
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/80a4876e-74d1-4c7d-921e-fa33d200a72e)
+
+remote repo, [albertprofe](https://github.com/albertprofe/simulations), is adding commits day after day. Thus remote repo, [enchufin](https://github.com/enchufin/simulations). is a lot of commits **behind**.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/7ca3a8df-332e-41ed-b4b3-c3a60b6e0091)
+
+
+So, in this case, [enchufin](https://github.com/enchufin/simulations) **is going to update/sync its remote repo** with the upstream updates (solving the conflicts) and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain.
+
+**The pull-request in this case will have any conflict!**
 
 
 # Project structure
