@@ -13,3 +13,5 @@
 [Postman & All CRUD **payment/card**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.6)
 
 [Postman & All CRUD **social**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.7)
+
+[Postman & All CRUD **team**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)
