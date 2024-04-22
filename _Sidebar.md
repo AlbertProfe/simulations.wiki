@@ -14,4 +14,4 @@
 
 [Postman & All CRUD **social**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.7)
 
-[Postman & All CRUD **team**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)
+[Postman & All CRUD **university**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)
