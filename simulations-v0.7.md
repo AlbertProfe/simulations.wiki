@@ -57,13 +57,12 @@ Then with **IntellJIdea** [tool](https://www.jetbrains.com/help/idea/resolve-con
 
 
 
-
 After that, [enchufin](https://github.com/enchufin/simulations) will `make a pull-request`:
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/25e740a8-6201-4288-a313-cdb128647b1a)
 
 
-**The pull-request in this case will have no conflict!**
+**The pull-request in this case will have no conflict!** (on github cloud) 
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/0133ff50-8dd4-4463-81df-d22b82bcdd41)
 
@@ -71,9 +70,17 @@ After that, [enchufin](https://github.com/enchufin/simulations) will `make a pul
 
 [AlbertProfe](https://github.com/AlbertProfe) merged commit [f1812d4](https://github.com/AlbertProfe/simulations/commit/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9) into AlbertProfe:master [now](https://github.com/AlbertProfe/simulations/pull/8#event-12569814065)
 
+Last step, update local project albertprofe:
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/ed2759a2-9a6b-4c13-9ebe-8a3c29cfa598)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/f622e0df-053a-4609-9192-7a898d038105)
+
+
+
 # Project structure
 
-to-do
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/60cbe736-eca6-41e1-b487-30ab1746b212)
 
 # POM
 
