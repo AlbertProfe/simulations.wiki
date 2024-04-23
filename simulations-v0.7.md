@@ -44,10 +44,13 @@ remote repo, [albertprofe](https://github.com/albertprofe/simulations), is addin
 > [!IMPORTANT]  
 > So, in this case, [enchufin](https://github.com/enchufin/simulations) is going to:
 >
-> * **update/sync its local repo** with the upstream updates (`git checkout & pull`)
-> * solving the conflicts with merge **local IntellJIdea tool** on a new branch (`AlbertProfe-master`)
-> * `push` to **remote enchufin repo**
-> * and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain with no conflicts.
+> 1. **update/sync his local repo** with the upstream updates (`git checkout & pull`)
+> 2. solving the conflicts with merge **local IntellJIdea tool** on a new branch (`AlbertProfe-master`)
+> 3. create remote repo branch (`AlbertProfe-master`)
+> 4. `push` to **remote enchufin repo** branch (`AlbertProfe-master`)
+> 5. and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain with no conflicts.
+> 6. albertprofe will accept the `pull-request`
+> 7. albertprofe will update his local repo
 >
 
 
