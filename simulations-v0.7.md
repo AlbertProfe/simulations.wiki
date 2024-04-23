@@ -88,7 +88,7 @@ Last step, update local project albertprofe:
 
 # POM
 
-[pom.xml](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/pom.xml)
+[pom.xml](https://github.com/AlbertProfe/simulations/blob/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/pom.xml)
 
 * new dependencies: **JPA** and **H2**
 
@@ -112,6 +112,8 @@ Last step, update local project albertprofe:
 
 ## Entities
 
+[Model](https://github.com/AlbertProfe/simulations/tree/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/model)
+
 Annotations:
 
 * `@OneToMany`: Establishes one-to-many relationship. Example: `Player` can have multiple `Simulation`. Used in JPA/Hibernate. Annotation: @OneToMany(mappedBy = "Player").`mappedBy`: Indicates the field on the inverse side of a **bidirectional** relationship. Specifies the field in the owning side that maps the relationship. Example: In a bidirectional OneToMany, mappedBy points to the field in the ManyToOne side.
@@ -122,10 +124,19 @@ Annotations:
 ### Player
 
 
-
 ``` java
 package com.example.demo.model;
-//.. imports
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.util.ArrayList;
+import java.util.List;
+
 
 @Entity
 @Data
@@ -148,19 +159,26 @@ public class Player {
     @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
     private List<Payment> payments = new ArrayList<>();
 
-    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+     @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
     private List<Card> cards = new ArrayList<>();
+
+    @OneToMany(mappedBy = "player", cascade = CascadeType.ALL)
+    private List<Social> socials = new ArrayList<>();
 
     public void addSimulation(Simulation simulation) {
         this.getSimulations().add(simulation);
-        //if (simulation.getPlayer() != null) simulation.getPlayer().getSimulations().remove(simulation);
+        //if (simulation.getId() != null) simulation.getId().getSimulations().remove(simulation);
         simulation.setPlayer(this);
     }
+    public void addSocial(Social social) {
+        this.getSocials().add(social);
+        social.setPlayer(this);
+    }
 
-    public void addSubscription(Subscription subscription) {
-        this.getSubscriptions().add(subscription);
-        //if (subscription.getgetPlayer() != null) subscription.getPlayer().getSubscriptions().remove(subscription);
-        subscription.setPlayer(this);
+
+    public void addCard(Card card) {
+        this.getCards().add(card);
+        card.setPlayer(this);
     }
 
     public void addPayment(Payment payment) {
@@ -169,14 +187,13 @@ public class Player {
         payment.setPlayer(this);
     }
 
-    public void addCard(Card card) {
-        this.getCards().add(card);
-        card.setPlayer(this);
+    public void addSubscription(Subscription subscription) {
+        this.getSubscriptions().add(subscription);
+        //if (subscription.getId() != null) subscription.getId().getSubscriptions().remove(subscription);
+        subscription.setPlayer(this);
+
     }
 }
-
-
-
 ```
 
 ### Social
@@ -189,22 +206,26 @@ import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import java.util.Date;
 
-@Data
-@NoArgsConstructor @AllArgsConstructor
+import java.util.ArrayList;
+import java.util.List;
+
 @Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Social {
-
     @Id
     private String id;
-    
-
+    private String name;
+    private boolean isActive;
+    private int numberDays;
+    private String socialUrl;
+    private String icon;
     @JsonIgnore
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name="PLAYER_FK")
     private Player player;
-
 }
 ```
 
@@ -235,8 +256,8 @@ spring.jpa.hibernate.ddl-auto=create-drop
 
 ## CRUD Repository
 
-* [PlayerRepository]()
-* [SocialRepository]()
+* [Repository](https://github.com/AlbertProfe/simulations/tree/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/repository)
+
 
 
 ```java
@@ -257,24 +278,21 @@ public interface SocialRepository extends CrudRepository<Social, String> {}
  
 **Runner**
 
-[RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
+[RunnerFillingDB.java](https://github.com/AlbertProfe/simulations/blob/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
 ## Service to Populate DB
 
 **Player & Social**
 
-* [PlayerService]()
-* [SocialService]()
-
+* [Service](https://github.com/AlbertProfe/simulations/tree/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/service)
 
 
 # Controller
 
 ## Rest Controller
 
-* [Player Rest Controller]()
-* [Social Rest Controller]()
-
+* [Player Rest Controller](https://github.com/AlbertProfe/simulations/blob/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/controller/PlayerRestController.java)
+* [Social Rest Controller](https://github.com/AlbertProfe/simulations/blob/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9/src/main/java/com/example/demo/controller/SocialRestController.java)
 
 
 
