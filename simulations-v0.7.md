@@ -293,7 +293,7 @@ public interface SocialRepository extends CrudRepository<Social, String> {}
 
 `http://localhost:8089/api/v1/social/socials`
 
-to-do image
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/1dac9c84-a225-40af-b0c9-7a94887c43a2)
 
 
 
