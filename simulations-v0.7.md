@@ -65,8 +65,11 @@ After that, [enchufin](https://github.com/enchufin/simulations) will `make a pul
 
 **The pull-request in this case will have no conflict!**
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/0133ff50-8dd4-4463-81df-d22b82bcdd41)
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/56845c7f-5c23-4ffd-81c6-772a40001630)
 
+[AlbertProfe](https://github.com/AlbertProfe) merged commit [f1812d4](https://github.com/AlbertProfe/simulations/commit/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9) into AlbertProfe:master [now](https://github.com/AlbertProfe/simulations/pull/8#event-12569814065)
 
 # Project structure
 
