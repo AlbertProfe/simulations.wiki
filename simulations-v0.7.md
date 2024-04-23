@@ -57,6 +57,9 @@ First at all, [enchufin](https://github.com/enchufin/simulations) will download 
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/b210cb20-1e60-4127-b40a-bd1b2e92a801)
 
+![warning zoom](https://github.com/AlbertProfe/simulations/assets/20115148/5f9ffaa5-94e7-496e-aeab-d1c835bbe814)
+
+
 First at all: [checkout](https://www.atlassian.com/git/tutorials/using-branches/git-checkout)
 
 ```terminal
