@@ -49,6 +49,20 @@ First at all, [enchufin](https://github.com/enchufin/simulations) will download 
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/b210cb20-1e60-4127-b40a-bd1b2e92a801)
 
+First at all: [checkout](https://www.atlassian.com/git/tutorials/using-branches/git-checkout)
+
+```terminal
+git checkout -b ＜new-branch＞ ＜existing-branch＞
+```
+
+By default `git checkout -b` will base the new-branch off the current **HEAD**. An optional additional branch parameter can be passed to git checkout. In the above example, ＜existing-branch＞ is passed which then bases new-branch off of existing-branch instead of the current **HEAD**.
+
+And then, `git pull`
+
+```terminal
+git pull https://github.com/AlbertProfe/simulations.git master
+```
+
 Then with **IntellJIdea** [tool](https://www.jetbrains.com/help/idea/resolve-conflicts.html) [enchufin](https://github.com/enchufin/simulations) will resolve Git conflicts and then merge-commit.
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/ef1b5de3-3551-4fd3-a3d6-e267bd9f7be4)
