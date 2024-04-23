@@ -41,10 +41,31 @@ remote repo, [albertprofe](https://github.com/albertprofe/simulations), is addin
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/7ca3a8df-332e-41ed-b4b3-c3a60b6e0091)
 
-
 So, in this case, [enchufin](https://github.com/enchufin/simulations) **is going to update/sync its remote repo** with the upstream updates (solving the conflicts) and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain.
 
-**The pull-request in this case will have any conflict!**
+First at all, [enchufin](https://github.com/enchufin/simulations) will download the project to local:
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/b210cb20-1e60-4127-b40a-bd1b2e92a801)
+
+Then with **IntellJIdea** [tool](https://www.jetbrains.com/help/idea/resolve-conflicts.html) [enchufin](https://github.com/enchufin/simulations) will resolve Git conflicts and then merge-commit.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/ef1b5de3-3551-4fd3-a3d6-e267bd9f7be4)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/4d87d453-7ce4-4efe-88bd-dbd81bb825ef)
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/7e47d888-a511-44f1-bdad-d3cd7e00bb0b)
+
+
+
+
+After that, [enchufin](https://github.com/enchufin/simulations) will `make a pull-request`:
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/25e740a8-6201-4288-a313-cdb128647b1a)
+
+
+**The pull-request in this case will have no conflict!**
+
+
 
 
 # Project structure
