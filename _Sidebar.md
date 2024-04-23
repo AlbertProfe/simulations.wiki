@@ -14,4 +14,4 @@
 
 [Postman & All CRUD **social**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.7)
 
-[Postman & All CRUD **trafficTrial / university**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)
+[Test Junit **trafficTrial / university**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)
