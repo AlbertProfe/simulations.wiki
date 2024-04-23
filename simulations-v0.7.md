@@ -41,12 +41,15 @@ remote repo, [albertprofe](https://github.com/albertprofe/simulations), is addin
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/7ca3a8df-332e-41ed-b4b3-c3a60b6e0091)
 
-So, in this case, [enchufin](https://github.com/enchufin/simulations) is going to:
+> [!IMPORTANT]  
+> So, in this case, [enchufin](https://github.com/enchufin/simulations) is going to:
+>
+> * **update/sync its local repo** with the upstream updates (`git checkout & pull`)
+> * solving the conflicts with merge **local IntellJIdea tool** on a new branch (`AlbertProfe-master`)
+> * `push` to **remote enchufin repo**
+> * and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain with no conflicts.
+>
 
-* **update/sync its local repo** with the upstream updates (`git checkout & pull`)
-* solving the conflicts with merge **local IntellJIdea tool** on a new branch (`AlbertProfe-master`)
-* `push` to **remote enchufin repo**
-* and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain with no conflicts.
 
 ## Download **albertprofe** project to **enchufin** and solve conflicts
 
