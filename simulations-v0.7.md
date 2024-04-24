@@ -49,8 +49,11 @@ remote repo, [albertprofe](https://github.com/albertprofe/simulations), is addin
 > 3. create remote repo branch (`AlbertProfe-master`)
 > 4. `push` to **remote enchufin repo** branch (`AlbertProfe-master`)
 > 5. and after that [enchufin](https://github.com/enchufin/simulations) will make a pull-request to [albertprofe](https://github.com/albertprofe/simulations) with `social` domain with no conflicts.
-> 6. albertprofe will accept the `pull-request`
-> 7. albertprofe will update his local repo
+>
+> And **albertprofe** will:
+>
+> 6. accept the `pull-request` with no conflicts
+> 7. update his local repo
 >
 
 
