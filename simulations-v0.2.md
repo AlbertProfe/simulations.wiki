@@ -3,7 +3,7 @@
 In this lab we are going to:
 
 - Focus on create Maven project with H2 JPA
-- Test it
+- Test it with API Rest and web
 - Work on @Entity
 
 
