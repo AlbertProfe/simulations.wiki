@@ -1,3 +1,13 @@
+# Project Overview
+
+In this lab we are going to:
+
+- Focus on project with H2 JPA and Postman
+- Test it with API Rest
+- Work on @Entity
+
+
+
 # Project structure
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/662ceea1-9287-4646-85b7-f1e913de750d)
