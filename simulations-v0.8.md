@@ -1,5 +1,6 @@
 # Project overview
 
+  - `n:m` with `1:n` and `n:1`: join table as `@Entity`
   - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): `inverse-side` or `owning-side`
      - Every @ManyToMany association has **two sides** and a **join table**:
        - the owning side
@@ -12,6 +13,7 @@
     - @OneToMany & @ManyToOne 
     - @ManyToMany
     - @JoinTable
+  - [JUnit Jupiter](https://junit.org/junit5/) to test
 
 # Project structure
 
