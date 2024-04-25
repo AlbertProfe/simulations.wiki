@@ -1,4 +1,20 @@
+# Project overview
+
+  - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): `inverse-side` or `owning-side`
+     - Every @ManyToMany association has **two sides** and a **join table**:
+       - the owning side
+       - the **join table** for the relationship created 
+         - the **join table** must be specified on the **owning side**. 
+       - and the non-owning, or inverse, side.
+     - If the association is bidirectional, either side may be designated as the owning side.
+     - If the relationship is (not) bidirectional, the **non-owning side must use the `mappedBy` element of the @ManyToMany annotation** to specify the relationship field or property of the owning side. 
+  - Annotations:
+    - @OneToMany & @ManyToOne 
+    - @ManyToMany
+    - @JoinTable
+
 # Project structure
+
 
 
 # POM
@@ -22,6 +38,30 @@
 
 ## JPA @ManyToMany
 
-[![](https://mermaid.ink/img/pako:eNqNU01rwzAM_SvGp65rD7uGURhsO21jUHYZuWix2gn8EWylEEr_-5zUjb12sDoHP6T3ZOk53svGKZSVbDSE8Eiw9WBqK-IaI-JdQ49e7I-xYS3X7MluBanLWDuyizhZFrDFIvLlnEawAhqmXZl4ocD3azKdBiZnVyJMOGTa7c6REqBUZs4yLDQ3WZNqf9h4oA_E_Up0J0z4V_FMnWUoMkzFD6VTRRdXutV4BEb1wGeGMRl80tAGLEXpJkqL4_mJcGyh6PXKFiYf-jcweJlX2IJng_a8xx7BP7vOqnHif9sctpSp5V0txXy5jGgeUeFbJRpnGeh04ZNi_ktRjFkqhk8upEFvgFT8p0cPasnfGEeTVYQKN9BprmVtD5EKHbt1bxtZbUAHXMiujfNgegZTFBWx86_poQzbQrZgP507cQ4_mtEKmg?type=png)](https://mermaid.live/edit#pako:eNqNU01rwzAM_SvGp65rD7uGURhsO21jUHYZuWix2gn8EWylEEr_-5zUjb12sDoHP6T3ZOk53svGKZSVbDSE8Eiw9WBqK-IaI-JdQ49e7I-xYS3X7MluBanLWDuyizhZFrDFIvLlnEawAhqmXZl4ocD3azKdBiZnVyJMOGTa7c6REqBUZs4yLDQ3WZNqf9h4oA_E_Up0J0z4V_FMnWUoMkzFD6VTRRdXutV4BEb1wGeGMRl80tAGLEXpJkqL4_mJcGyh6PXKFiYf-jcweJlX2IJng_a8xx7BP7vOqnHif9sctpSp5V0txXy5jGgeUeFbJRpnGeh04ZNi_ktRjFkqhk8upEFvgFT8p0cPasnfGEeTVYQKN9BprmVtD5EKHbt1bxtZbUAHXMiujfNgegZTFBWx86_poQzbQrZgP507cQ4_mtEKmg)
+In Java Persistence API (JPA), **the core of many-to-many relationships revolves around the concept of mapping entities to database tables in a relational database**.
+
+In a many-to-many relationship, entities from one class can be associated with multiple entities from another class, and vice versa. JPA provides **mechanisms** to represent and manage these relationships effectively.
+
+The core of JPA many-to-many relationships involves defining associations between entities using annotations like `@ManyToMany`. These annotations establish the relationships between entities and allow JPA to generate the necessary database tables and **foreign key** constraints automatically. Additionally, JPA provides ways to manage the association table, allowing for cascading operations, fetching strategies, and specifying join columns.
+
+> [!NOTE]
+> In addition to managing many-to-many relationships, Java Persistence API (JPA) serves as an Object-Relational Mapping (ORM) framework, abstracting the complexities of database interactions. It maps Java objects to database tables, providing a seamless way to store, retrieve, and manipulate data using familiar object-oriented programming paradigms.
+
+- Idea: there will be a @ManyToMany relationship between `Player` and `University`
+
+[![](https://mermaid.ink/img/pako:eNqNU01rwzAM_SvGp65rD7uGURhsO21jUHYZuWix2gr8EWylEEr_-9zETdy0hzqHPKQn-eklOsjKKZSFrDSE8Eqw9WBKK-LpIuJbQ4teHPrY6SzX7MluBanrWN2xszhZFrDFLPLnnEawAiqmfZ74oMDPazKNBiZnVyIMOIy0x70jJUCpkTkbYVbzMG39Y-N9PhC3K9GcMeGt3iN1NkIxwtT7mBuVibjTrMojMKoXnvjFZPBNQx0wL0ofInc43p8IvYRM650SBh_aLzB4nVdYg2eDdqqxRfDvrrGqm3hqda91lcTecrhnzC6GunQ1pUr5VEoxXy4jmkeU2VyIylkGOv8eQ8X8oiJzJa84PXIhDXoDpOIGdJaVkncYnZBFhAo30GguZWmPkQoNu3VrK1lsQAdcyKaO42NamiGKitj5z7RWp9dC1mB_nTtzjv93xBnL?type=png)](https://mermaid.live/edit#pako:eNqNU01rwzAM_SvGp65rD7uGURhsO21jUHYZuWix2gr8EWylEEr_-9zETdy0hzqHPKQn-eklOsjKKZSFrDSE8Eqw9WBKK-LpIuJbQ4teHPrY6SzX7MluBanrWN2xszhZFrDFLPLnnEawAiqmfZ74oMDPazKNBiZnVyIMOIy0x70jJUCpkTkbYVbzMG39Y-N9PhC3K9GcMeGt3iN1NkIxwtT7mBuVibjTrMojMKoXnvjFZPBNQx0wL0ofInc43p8IvYRM650SBh_aLzB4nVdYg2eDdqqxRfDvrrGqm3hqda91lcTecrhnzC6GunQ1pUr5VEoxXy4jmkeU2VyIylkGOv8eQ8X8oiJzJa84PXIhDXoDpOIGdJaVkncYnZBFhAo30GguZWmPkQoNu3VrK1lsQAdcyKaO42NamiGKitj5z7RWp9dC1mB_nTtzjv93xBnL)
+
+## JPA @ManyToMany: Player, TrafficTrial & University
+
+This lab will provide the two ways to `n:m` relationship, in this example, there are two **many-to-many** relationships:
+
+- `Player` with `TrafficTrial` via `Enrollments` (using a join table Enrolling)
+- `TrafficTrial` with `University`
+
+**Player with TrafficTrial via Enrollments**: This represents a scenario where a player can enroll in multiple traffic trials, and a traffic trial can have multiple players. The `Enrolling` class serves as the join table between `Player` and `TrafficTrial`.
+
+**TrafficTrial with University**: This represents a scenario where a traffic trial can be associated with multiple universities, and a university can have multiple traffic trials.
+
+
 
 [![](https://mermaid.ink/img/pako:eNqtVLFugzAQ_RXLE02ToWtUIVVtOrVVpaRLxXLFl9SSsZExkVCUf68hBB-EVAyBgcdx77h7z_aBp0YgX_JUQVG8SNhZyBLN_NVE2KeCCi07nGL1tVg7K_WOSXEZy5tsEpfaMdghifwYoxA0g9TJPf3wJgv3uJZZqcBJo2NWdLgIafd7IwUDIUJmFCDh3A1Lr7Q1SvkuY4ZnOFa4y4s6FAht1SOViPx-okypRXAontxAKSczXCnIC6Sk1gKqrf8_7SA0OrGB0zwvvolBBzlUGWp3yRAI6tloIRs_2P_tNfGNhe1WphsrQTFHXkZH6GXffoprTd58ZYSqX9qvb1tIV8Ws7PBY3ZAZBUg4pPRAu1Y8wpooXSj-ARmO2Z2DdQMRa2krBPtqSi2aBT-cmboY90wfm5tmR1eXy9j09aO1NOEPCWezxcKjmUdkNy5ZarQDeT4_rjCCmUNCr6fpNGLHKdWTZi3slaTE-uZznqHNQAp_IjdOJtz9ojeILz0UuIVSuYQn-uhToXRmXemUL7deX5zzMveuYHuId1H0e9bY9_aYrx9znoP-Nuacc_wDu2TmTg?type=png)](https://mermaid.live/edit#pako:eNqtVLFugzAQ_RXLE02ToWtUIVVtOrVVpaRLxXLFl9SSsZExkVCUf68hBB-EVAyBgcdx77h7z_aBp0YgX_JUQVG8SNhZyBLN_NVE2KeCCi07nGL1tVg7K_WOSXEZy5tsEpfaMdghifwYoxA0g9TJPf3wJgv3uJZZqcBJo2NWdLgIafd7IwUDIUJmFCDh3A1Lr7Q1SvkuY4ZnOFa4y4s6FAht1SOViPx-okypRXAontxAKSczXCnIC6Sk1gKqrf8_7SA0OrGB0zwvvolBBzlUGWp3yRAI6tloIRs_2P_tNfGNhe1WphsrQTFHXkZH6GXffoprTd58ZYSqX9qvb1tIV8Ws7PBY3ZAZBUg4pPRAu1Y8wpooXSj-ARmO2Z2DdQMRa2krBPtqSi2aBT-cmboY90wfm5tmR1eXy9j09aO1NOEPCWezxcKjmUdkNy5ZarQDeT4_rjCCmUNCr6fpNGLHKdWTZi3slaTE-uZznqHNQAp_IjdOJtz9ojeILz0UuIVSuYQn-uhToXRmXemUL7deX5zzMveuYHuId1H0e9bY9_aYrx9znoP-Nuacc_wDu2TmTg)
