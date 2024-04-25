@@ -1,3 +1,11 @@
+# Project Overview
+
+In this lab we are going to:
+
+- Focus on API Rest and H2 JPA
+- Delete web features
+- Work on @OneToMany with 2 @Entities
+- Define DDD
 
 # Project structure
 
