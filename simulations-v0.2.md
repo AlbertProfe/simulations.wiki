@@ -1,3 +1,12 @@
+# Project Overview
+
+In this lab we are going to:
+
+- Focus on create Maven project with H2 JPA
+- Test it
+- Work on @Entity
+
+
 
 # Create project
 
