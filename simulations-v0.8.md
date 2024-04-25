@@ -142,3 +142,5 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 #  Output
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/e2e07169-9015-43b4-8232-3fdd8522b967)
+
