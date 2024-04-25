@@ -1,5 +1,15 @@
+# Project Overview
+
+In this lab we are going to:
+
+- Focus on create Maven project
+- Test it with API Rest and web and fake data
+- Create fake data at @Service
+
+
 
 # Create project
+
 <p align="center">
 <img src="https://github.com/AlbertProfe/simulations/assets/20115148/c58f9924-6d80-41f9-b4fe-6ee98c3e8ac1" width="750">
 </p>
