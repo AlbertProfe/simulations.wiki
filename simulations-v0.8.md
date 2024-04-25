@@ -42,7 +42,7 @@
 
 In Java Persistence API (JPA), **the core of many-to-many relationships revolves around the concept of mapping entities to database tables in a relational database**.
 
-In a many-to-many relationship, entities from one class can be associated with multiple entities from another class, and vice versa. JPA provides **mechanisms** to represent and manage these relationships effectively.
+In a [manytomany](https://www.baeldung.com/jpa-many-to-many) relationship, entities from one class can be associated with multiple entities from another class, and vice versa. JPA provides **mechanisms** to represent and manage these relationships effectively.
 
 The core of JPA many-to-many relationships involves defining associations between entities using annotations like `@ManyToMany`. These annotations establish the relationships between entities and allow JPA to generate the necessary database tables and **foreign key** constraints automatically. Additionally, JPA provides ways to manage the association table, allowing for cascading operations, fetching strategies, and specifying join columns.
 
@@ -68,12 +68,77 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 [![](https://mermaid.ink/img/pako:eNqtVLFugzAQ_RXLE02ToWtUIVVtOrVVpaRLxXLFl9SSsZExkVCUf68hBB-EVAyBgcdx77h7z_aBp0YgX_JUQVG8SNhZyBLN_NVE2KeCCi07nGL1tVg7K_WOSXEZy5tsEpfaMdghifwYoxA0g9TJPf3wJgv3uJZZqcBJo2NWdLgIafd7IwUDIUJmFCDh3A1Lr7Q1SvkuY4ZnOFa4y4s6FAht1SOViPx-okypRXAontxAKSczXCnIC6Sk1gKqrf8_7SA0OrGB0zwvvolBBzlUGWp3yRAI6tloIRs_2P_tNfGNhe1WphsrQTFHXkZH6GXffoprTd58ZYSqX9qvb1tIV8Ws7PBY3ZAZBUg4pPRAu1Y8wpooXSj-ARmO2Z2DdQMRa2krBPtqSi2aBT-cmboY90wfm5tmR1eXy9j09aO1NOEPCWezxcKjmUdkNy5ZarQDeT4_rjCCmUNCr6fpNGLHKdWTZi3slaTE-uZznqHNQAp_IjdOJtz9ojeILz0UuIVSuYQn-uhToXRmXemUL7deX5zzMveuYHuId1H0e9bY9_aYrx9znoP-Nuacc_wDu2TmTg?type=png)](https://mermaid.live/edit#pako:eNqtVLFugzAQ_RXLE02ToWtUIVVtOrVVpaRLxXLFl9SSsZExkVCUf68hBB-EVAyBgcdx77h7z_aBp0YgX_JUQVG8SNhZyBLN_NVE2KeCCi07nGL1tVg7K_WOSXEZy5tsEpfaMdghifwYoxA0g9TJPf3wJgv3uJZZqcBJo2NWdLgIafd7IwUDIUJmFCDh3A1Lr7Q1SvkuY4ZnOFa4y4s6FAht1SOViPx-okypRXAontxAKSczXCnIC6Sk1gKqrf8_7SA0OrGB0zwvvolBBzlUGWp3yRAI6tloIRs_2P_tNfGNhe1WphsrQTFHXkZH6GXffoprTd58ZYSqX9qvb1tIV8Ws7PBY3ZAZBUg4pPRAu1Y8wpooXSj-ARmO2Z2DdQMRa2krBPtqSi2aBT-cmboY90wfm5tmR1eXy9j09aO1NOEPCWezxcKjmUdkNy5ZarQDeT4_rjCCmUNCr6fpNGLHKdWTZi3slaTE-uZznqHNQAp_IjdOJtz9ojeILz0UuIVSuYQn-uhToXRmXemUL7deX5zzMveuYHuId1H0e9bY9_aYrx9znoP-Nuacc_wDu2TmTg)
 
-# Entities
+## Entities
+
+-  [Model](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/model)
 
 # Repository
 
+- [Repository](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/repository)
+
 # JUnit
 
-#  Resources
+```java
+	@Test
+	void createOneEnrollment() {
 
-[manytomany](https://www.baeldung.com/jpa-many-to-many)
+		String id1 = UUID.randomUUID().toString();
+		Player p1 = new Player();
+		p1.setId(id1);
+
+		String id2 = UUID.randomUUID().toString();
+		Player p2 = new Player();
+		p2.setId(id2);
+
+		String id3 = UUID.randomUUID().toString();
+		Player p3 = new Player();
+		p3.setId(id3);
+
+		String id4 = UUID.randomUUID().toString();
+		Player p4 = new Player();
+		p4.setId(id4);
+
+		playerRepository.save(p1);
+		playerRepository.save(p2);
+		playerRepository.save(p3);
+		playerRepository.save(p4);
+
+		assertEquals(id1,
+				playerRepository.findById(id1).get().getId());
+		assertEquals(id2,
+				playerRepository.findById(id2).get().getId());
+		assertEquals(id3,
+				playerRepository.findById(id3).get().getId());
+		assertEquals(id4,
+				playerRepository.findById(id4).get().getId());
+
+		String tt_id1 = UUID.randomUUID().toString();
+		TrafficTrial tt1 = new TrafficTrial();
+		tt1.setId(tt_id1);
+
+		trafficTrialRepository.save(tt1);
+
+		String e_id1 = UUID.randomUUID().toString();
+		Enrollment e1 = new Enrollment();
+		e1.setId(e_id1);
+
+		tt1.addEnrollment(e1);
+		p1.addEnrollment(e1);
+
+		e1.setPlayer(p1);
+		e1.setTrafficTrial(tt1);
+
+		enrollmentRepository.save(e1);
+
+		assertEquals(e_id1,
+				enrollmentRepository.findById(e_id1).get().getId());
+
+		System.out.println("e1-id: " + enrollmentRepository.findById(e_id1).get().getId());
+		System.out.println("p1-id: " + enrollmentRepository.findById(e_id1).get().getPlayer().getId());
+		System.out.println("tt1-id: " + enrollmentRepository.findById(e_id1).get().getTrafficTrial().getId());
+
+	}
+```
+
+#  Output
+
