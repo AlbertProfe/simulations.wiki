@@ -40,6 +40,8 @@
 
 ## JPA @ManyToMany
 
+- [Java Persistance](https://en.wikibooks.org/wiki/Java_Persistence)
+
 In Java Persistence API (JPA), **the core of many-to-many relationships revolves around the concept of mapping entities to database tables in a relational database**.
 
 In a [manytomany](https://www.baeldung.com/jpa-many-to-many) relationship, entities from one class can be associated with multiple entities from another class, and vice versa. JPA provides **mechanisms** to represent and manage these relationships effectively.
