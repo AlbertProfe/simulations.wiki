@@ -97,11 +97,11 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 **TrafficTrial**
 
-to-do
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/dd245218-9258-43cf-95ed-0084bcbef337)
 
 **University**
 
-to-do
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/e262d538-8a5b-41df-b418-5569d068956a)
 
 # Repository
 
