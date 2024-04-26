@@ -88,7 +88,7 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/06ba1ecb-55a6-48a9-a910-179981c12242)
 
-### `n:m`: TrafficTrial n:m` University
+### `n:m`: TrafficTrial `n:m` University
 
 **TrafficTrial**
 
