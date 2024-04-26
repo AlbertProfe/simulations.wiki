@@ -182,8 +182,41 @@ The JUnit 5 version contains a number of nice innovations, with the goal of supp
 
 	}
 ```
+## Test `createOneTrial_University()`
+
+```java
+@Test
+	void createOneTrial_University() {
+
+		String u_id1 = UUID.randomUUID().toString();
+		University u1 = new University();
+		u1.setId(u_id1);
+
+		universityRepository.save(u1);
+
+		String tt_id1 = UUID.randomUUID().toString();
+		TrafficTrial tt1 = new TrafficTrial();
+		tt1.setId(tt_id1);
+
+		trafficTrialRepository.save(tt1);
+
+		u1.addTrafficTrial(tt1);
+
+		universityRepository.save(u1);
+
+		System.out.println("u1-id: " + universityRepository.findById(u_id1).get().getId());
+		System.out.println("tt1-id: " + trafficTrialRepository.findById(tt_id1).get().getId());
+
+	}
+```
+
 
 #  Output
 
+**createOneEnrollment**
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/e2e07169-9015-43b4-8232-3fdd8522b967)
 
+**createOneTrial_University**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/6fa0d888-ce04-453e-8257-54085e29a150)
