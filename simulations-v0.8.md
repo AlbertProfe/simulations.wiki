@@ -72,11 +72,40 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 -  [Model](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/model)
 
+### `n:m`: Player `1:n` Enrollment `n:1` TrafficTrial
+
+**Player**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/e030ab12-d879-4a5c-8b41-885fb41be7b4)
+
+
+**Enrollment**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/3f3d896a-72b1-4549-bbbf-0e72eaa98038)
+
+**TrafficTrial**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/06ba1ecb-55a6-48a9-a910-179981c12242)
+
+**University**
+
 # Repository
 
 - [Repository](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/repository)
 
 # JUnit
+
+- [JUnit 5](https://junit.org/junit5/docs/snapshot/user-guide/)
+- [Writing Tests](https://junit.org/junit5/docs/snapshot/user-guide/#writing-tests)
+
+> [!NOTE]
+> For Maven, check out the [junit5-jupiter-starter-maven](https://github.com/junit-team/junit5-samples/tree/HEAD/junit5-jupiter-starter-maven) project.
+
+[JUnit ](http://junit.org/junit5/)is **one of the most popular unit-testing frameworks in the Java ecosystem**.
+
+The JUnit 5 version contains a number of nice innovations, with the goal of supporting new features in Java 8 and above, as well as enabling `many different styles of testing.`
+
+## Test `createOneEnrollment()`
 
 ```java
 	@Test
