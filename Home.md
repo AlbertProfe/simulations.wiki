@@ -40,10 +40,10 @@ end
 | [project v0.5](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.5)   | adding **pull-request** `subscription` domain| [GitHub code v0.5](https://github.com/AlbertProfe/simulations/tree/ad9ed6550d69746d4039a66c3f918123dfbbd93a)  | [ad9ed65](https://github.com/AlbertProfe/simulations/commit/ad9ed6550d69746d4039a66c3f918123dfbbd93a) |
 | [project v0.6](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.6)   | adding **pull-request** `payment/card` domain and solve **merge-conflicts** | [GitHub code v0.6](https://github.com/AlbertProfe/simulations/tree/780867daec7a4bdffc709f991795bc8c7c824529)  | [780867d](https://github.com/AlbertProfe/simulations/commit/780867daec7a4bdffc709f991795bc8c7c824529) |
 | [project v0.7](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.7)   | adding **pull-request** `social` domain and solve **merge-conflicts** | [GitHub code v0.7](https://github.com/AlbertProfe/simulations/tree/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9)  | [f1812d4e](https://github.com/AlbertProfe/simulations/commit/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9) |
-| [project v0.8](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)   | `@ManyToMany`: `Player`, `University`, `Enrollment`,  `TrafficTrial` with **JUnit** |   |  |
-|   | `n:m`: `Player` <1:n> `Enrollment` <n:1> `TrafficTrial`, basic **Unitary Test** `createOneEnrollment`  | [GitHub code v0.8](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e)  | [136b73](https://github.com/AlbertProfe/simulations/commit/136b737a5e8ec99e952c50048fd166ee5bbbad0e) |
-|   | `n:m`: `Player` <1:n> `Enrollment` <n:1> `TrafficTrial` | [GitHub code v0.8]()  | [????]() |
-|   | `n:m`:  `TrafficTrial` <n:m> `University` | [GitHub code v0.8]()  | [????]() |
+| [project v0.8](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.8)   | `n:m`: `Player`, `University`, `Enrollment`,  `TrafficTrial` with **JUnit** |   |  |
+|   | `n:m`: `Player` <1:n> `Enrollment` <n:1> `TrafficTrial`, basic **Unitary Test** `createOneEnrollment`  | [GitHub code v0.8.1](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e)  | [136b73](https://github.com/AlbertProfe/simulations/commit/136b737a5e8ec99e952c50048fd166ee5bbbad0e) |
+|   | `n:m`:  `TrafficTrial` <n:m> `University`, basic **Unitary Test** `createOneTrial_University`  | [GitHub code v0.8.2]()  | [????]() |
+|   | `n:m`: `Player` <1:n> `Enrollment` <n:1> `TrafficTrial` | [GitHub code v0.8.3]()  | [????]() |
 
 # API Rest
 
