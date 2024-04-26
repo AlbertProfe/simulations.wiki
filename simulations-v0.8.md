@@ -76,9 +76,10 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 ## Entities
 
--  [Model](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/model)
 
 ### `n:m`: Player `1:n` Enrollment `n:1` TrafficTrial
+
+-  [Model](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e/src/main/java/com/example/demo/model)
 
 **Player**
 
@@ -94,6 +95,8 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/06ba1ecb-55a6-48a9-a910-179981c12242)
 
 ### `n:m`: TrafficTrial `n:m` University
+
+-  [Model](https://github.com/AlbertProfe/simulations/tree/8d3471323d96ee38cde73ad1339afc9b6a2be574/src/main/java/com/example/demo/model)
 
 **TrafficTrial**
 
