@@ -17,7 +17,6 @@
     - @JoinTable
     - @JoinColumn
     - @JsonIgnore
-  - [JUnit Jupiter](https://junit.org/junit5/) to test
   - H2 database & **CommandLineRunner** to fill all tables with _fake-data_ (Java Faker)
 
 # Project structure
