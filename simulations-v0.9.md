@@ -340,6 +340,15 @@ public class UniversityService {
 
 #  Output
 
+Checking the data at H2 console:
+
+
+## Player `1:n` Simulation, Card, Subscription, Payments, Social
+
+`http://localhost:8089/h2-console/`
+
+`SELECT * FROM PLAYER`
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/362a78d0-7300-46ca-983c-a280b969b0b1)
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/93db5033-744d-4f0e-80a8-c25f56cbad0f)
@@ -348,16 +357,28 @@ public class UniversityService {
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/d206f4a4-8a85-4b88-b6b4-cc3d731ddcda)
 
-
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/6d9c1e10-7dbd-4da4-9093-a95d342087f9)
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/a49e1e93-e0fe-4f86-aa5d-c6b9a1a0dafb)
+
+## TrafficTrial `n:m` University
+
+`http://localhost:8089/h2-console/`
+
+`SELECT * FROM TRAFFIC_TRIAL`
+
+`SELECT * FROM TRAFFIC_UNIVERSITY`
+
+`SELECT * FROM TRAFFIC_TRIAL_UNIVERSITY_FKS`
+
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/eab9c400-060a-4616-a9a7-f1d6802c0e0f)
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/4f68362b-eff5-4c7f-9f14-4ceb081cff9a)
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/09560269-3801-4903-9867-166e18d99493)
+
+## Enrollments
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/a5cad727-e067-459b-ab6f-c67b442ee801)
 
