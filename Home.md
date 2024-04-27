@@ -45,6 +45,33 @@ end
 |   | `n:m`:  `TrafficTrial` <n:m> `University`, basic **Unitary Test** `createOneTrial_University`  | [GitHub code v0.8.2](https://github.com/AlbertProfe/simulations/tree/8d3471323d96ee38cde73ad1339afc9b6a2be574)  | [8d3471](https://github.com/AlbertProfe/simulations/commit/8d3471323d96ee38cde73ad1339afc9b6a2be574) |
 | [project v0.9](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.9)   | Populate whole DB-H2 tables: `Enrollment`, `TrafficTrial`, `University` | [GitHub code v0.9](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1)  | [9791b41](https://github.com/AlbertProfe/simulations/commit/9791b4105e0325d2ab7d4020f96d37c01f173ea1) |
 
+
+# Summary
+
+> [!NOTE]
+> This project is a Spring Boot application created using Maven, with dependencies including:
+> - Lombok, Java Faker
+> - Web, H2, JPA,
+> - and Thymeleaf.
+>
+> It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. 
+
+The project includes:
+
+-  a `simulation` class,
+- application configuration files like `application.properties`, 
+- **controllers/services** for handling simulations,
+- templates are provided for web rendering and
+- screenshots demonstrate both web and **API REST endpoints.**
+
+This **Spring Boot application** serves as the server backend for a **React web application**. It establishes a communication channel between the frontend and backend, allowing the React web application to interact with the database and perform various operations. The backend utilizes **JPA (Java Persistence API)** repository for seamless interaction with the **H2 database**.
+
+
+> This architecture creates a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the **decoupled** nature of the frontend and backend components.
+
+Additionally, using JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database.
+
+
 # API Rest
 
 [API Rest documentation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
@@ -67,14 +94,3 @@ H2, the Java SQL database. The main features of H2 are:
 One of the notable features of H2 Database is its ability to run in embedded mode, where it can be embedded within Java applications, allowing developers to create self-contained applications with an embedded database. Additionally, H2 Database supports in-memory databases, which are stored entirely in RAM, providing extremely fast read and write operations, albeit with data being volatile and not persisted beyond the lifetime of the application.
 
 **H2 Database is popular among developers for its simplicity, performance, and ease of integration, making it a preferred choice for projects requiring an embedded or lightweight database solution.**
-
-# Summary
-This project is a Spring Boot application created using Maven, with dependencies including Lombok, Java Faker, and Thymeleaf. It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. The project includes a simulation class, application configuration files like application.properties, and controllers/services for handling simulations. Templates are provided for web rendering. Screenshots demonstrate both web and API REST endpoints.
-
-This **Spring Boot application** serves as the server backend for a **React web application**. It establishes a communication channel between the frontend and backend, allowing the React web application to interact with the database and perform various operations. The backend utilizes **JPA (Java Persistence API)** repository for seamless interaction with the **H2 database**.
-
-By integrating with React, users can access dynamic content and functionalities provided by the backend, enhancing the overall user experience. The backend handles requests from the React frontend, processes data, and interacts with the database using JPA repository, ensuring data integrity and reliability.
-
-> This architecture fosters a robust and scalable web application ecosystem, where changes in the frontend can be seamlessly accommodated by the backend, thanks to the **decoupled** nature of the frontend and backend components.
-
-Additionally, using JPA repository simplifies database operations, abstracting away low-level details and providing a more intuitive interface for interacting with the database.
