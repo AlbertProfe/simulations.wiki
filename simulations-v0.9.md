@@ -96,6 +96,20 @@ public class RunnerFillingDB implements ApplicationRunner {
 
 ## TrafficTrialService
 
+This Spring Boot service class, `TrafficTrialService`, is responsible for populating a H2 database table with fake data related to traffic trials. Let's break down the logic:
+
+1. **Autowired Repositories and Services**: The class injects `TrafficTrialRepository`, `UniversityRepository`, and `UniversityService` using Spring's `@Autowired` annotation. These repositories and service will be used to interact with the database and create fake data for the `TrafficTrial` and `University` entities.
+
+2. **createFakeTrafficTrials() Method**: This method generates fake traffic trial data using the `Faker` library. It creates a list of `TrafficTrial` objects with random values for attributes such as `id`, `initDate`, `endingDate`, `budget`, `mainInvestigator`, `qty`, `status`, and `description`.
+
+3. **populate() Method**: This method is responsible for populating the database with fake data. It calls `createFakeTrafficTrials()` to get a list of fake traffic trials and `createFakeUniversitys()` from the `UniversityService` to get a list of fake universities.
+
+4. **Saving Data**: It iterates over each `TrafficTrial` object and saves it to the `TrafficTrialRepository`. Then, it iterates over each `University` object, saves it to the `UniversityRepository`, associates it with the corresponding `TrafficTrial`, and saves the updated `TrafficTrial` object again.
+
+5. **Return**: Finally, it returns the list of fake traffic trials.
+
+This service class encapsulates the logic for generating and populating fake data into the database. It's useful for testing purposes or for initializing a database with sample data.
+
 
 ```java
 package com.example.demo.service;
@@ -109,9 +123,7 @@ import com.github.javafaker.Faker;
 import jakarta.persistence.AttributeOverride;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
 import java.util.*;
-
 
 @Service
 public class TrafficTrialService {
@@ -129,7 +141,6 @@ public class TrafficTrialService {
         Faker faker = new Faker(new Locale("en-GB"));
         Date date = new Date();
         List<TrafficTrial> trafficTrials = new ArrayList<>();
-
         // ref variable creation UUID
         String uniqueID;
 
@@ -154,7 +165,6 @@ public class TrafficTrialService {
     public List<TrafficTrial> populate() {
 
         List<TrafficTrial> trafficTrials = createFakeTrafficTrials();
-
         List<University> universitys = universityService.createFakeUniversitys();
 
         for (TrafficTrial tt: trafficTrials){
@@ -164,16 +174,27 @@ public class TrafficTrialService {
                 tt.addUniversity(uni);
                 trafficTrialRepository.save(tt);
             }
-
         }
         return trafficTrials;
     }
-
 }
 
 ```
 
 ## EnrollmentService
+
+This Spring Boot service class, `EnrollmentService`, is responsible for creating and populating fake enrollments related to players and traffic trials in a H2 database table. Let's delve into its logic:
+
+1. **Autowired Repositories**: The class injects `EnrollmentRepository`, `PlayerRepository`, and `TrafficTrialRepository` using Spring's `@Autowired` annotation. These repositories will be used to interact with the database.
+
+2. **createFakeEnrollments() Method**: This method generates fake enrollment data using the `Faker` library. It retrieves all players and traffic trials from their respective repositories. Then, for each player, it iterates over all traffic trials and creates an enrollment for each combination of player and traffic trial. It assigns random values for attributes such as `id`, `joinDate`, `salary`, `status`, and sets `active` to `true`.
+
+3. **populate() Method**: This method calls `createFakeEnrollments()` to get a list of fake enrollments and saves each enrollment to the `EnrollmentRepository`.
+
+4. **Return**: Finally, it returns the list of fake enrollments.
+
+This service class encapsulates the logic for generating and populating fake enrollment data into the database, linking players to traffic trials. It's useful for testing or initializing a database with sample data.
+
 
 ```java
 package com.example.demo.service;
@@ -189,10 +210,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.*;
 
-
 @Service
 public class EnrollmentService {
-
 
     @Autowired
     EnrollmentRepository enrollmentRepository;
@@ -216,8 +235,6 @@ public class EnrollmentService {
 
         for (Player player : players){
 
-            //int trafficTrialQtyByPlayer = faker.number().numberBetween(1,5);
-            //for (int i = 0; i < trafficTrialQtyByPlayer; i++) {
             for (TrafficTrial trafficTrial : trafficTrials){
 
                 uniqueID = UUID.randomUUID().toString();
@@ -247,16 +264,26 @@ public class EnrollmentService {
         for (Enrollment enrollment : enrollments){
             enrollmentRepository.save(enrollment);
         }
-
         return enrollments;
     }
-
-
 }
 
 ```
 
 ## UniversityService
+
+This `UniversityService` class is responsible for generating fake data related to universities and populating a database table with this data.
+
+1. **Autowired Repository**: The class injects `UniversityRepository` using Spring's `@Autowired` annotation. This repository will be used to interact with the database.
+
+2. **createFakeUniversitys() Method**: This method generates fake university data using the `Faker` library. It creates a list of `University` objects with random values for attributes such as `id`, `name`, `faculty`, `establishmentYear`, and initializes an empty list for associated `TrafficTrial` objects.
+
+3. **populate() Method**: This method is responsible for populating the database with fake university data. It calls `createFakeUniversitys()` to get a list of fake universities and saves each university to the database using the `UniversityRepository`.
+
+4. **Return**: Finally, it returns the list of fake universities.
+
+This service class encapsulates the logic for generating and populating fake university data into the database. It's useful for testing purposes or for initializing a database with sample data.
+
 
 ```java
 package com.example.demo.service;
@@ -267,11 +294,11 @@ import com.github.javafaker.Faker;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import java.util.*;
+
 @Service
 public class UniversityService {
     @Autowired
     UniversityRepository universityRepository;
-
 
     public List<University> createFakeUniversitys() {
 
@@ -295,7 +322,6 @@ public class UniversityService {
             );
             universitys.add(university);
         }
-
         return universitys;
     }
 
@@ -304,17 +330,11 @@ public class UniversityService {
         List<University> universitys = createFakeUniversitys();
         int qtyUniversitys = universitys.size();
 
-
         for (int i = 0; i < qtyUniversitys ; i++ ){
-
             universityRepository.save(universitys.get(i));
-
         }
-
         return universitys;
     }
-
-
 }
 
 ```
