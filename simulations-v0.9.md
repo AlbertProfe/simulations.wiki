@@ -17,7 +17,7 @@
     - @JoinTable
     - @JoinColumn
     - @JsonIgnore
-  - H2 database & **CommandLineRunner** to fill all tables with _fake-data_ (Java Faker)
+  - H2 database & **CommandLineRunner** to fill **all tables** with _fake-data_ (Java Faker)
 
 # Project structure
 
