@@ -349,6 +349,16 @@ Checking the data at H2 console:
 
 `SELECT * FROM PLAYER`
 
+`SELECT * FROM CARD`
+
+`SELECT * FROM SIMULATION`
+
+`SELECT * FROM PAYMENT`
+
+`SELECT * FROM SOCIAL`
+
+`SELECT * FROM SUBSCRIPTION`
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/362a78d0-7300-46ca-983c-a280b969b0b1)
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/93db5033-744d-4f0e-80a8-c25f56cbad0f)
@@ -365,9 +375,9 @@ Checking the data at H2 console:
 
 `http://localhost:8089/h2-console/`
 
-`SELECT * FROM TRAFFIC_TRIAL`
-
 `SELECT * FROM TRAFFIC_UNIVERSITY`
+
+`SELECT * FROM TRAFFIC_TRIAL`
 
 `SELECT * FROM TRAFFIC_TRIAL_UNIVERSITY_FKS`
 
@@ -378,7 +388,11 @@ Checking the data at H2 console:
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/09560269-3801-4903-9867-166e18d99493)
 
-## Enrollments
+## Enrollments `n:1` Player & TrafficTrial
+
+`http://localhost:8089/h2-console/`
+
+`SELECT * FROM ENROLLMENT` 
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/a5cad727-e067-459b-ab6f-c67b442ee801)
 
