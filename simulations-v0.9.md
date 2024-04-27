@@ -60,17 +60,19 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 ## Entities
 
--  [Model]()
+-  [Model](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1/src/main/java/com/example/demo/model)
 
 
 # Repository
 
-- [Repository]()
+- [Repository](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1/src/main/java/com/example/demo/repository)
 
 # Service
 
 > [!NOTE]
 > To **populate** the db we should modify `RunnerFillingDB`
+
+- [Service](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1/src/main/java/com/example/demo/service)
 
 ```java
 @Component
