@@ -1,11 +1,30 @@
 # Project overview
 
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
-  - `MongoDB `dependency and `application.properties` configuration: **string connection**
+  - `MongoDB `dependency and
+  - `application.properties` configuration: **string connection**
 
 # Project structure
 
 todo
+
+# MongoDB
+
+## Create DB & Collection
+
+## String Connection
+
+### Network access
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5b8770a8-d030-489c-afd9-a29d5e50ce55)
+
+### Database Access
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/23568987-b793-49a2-b259-b70cd6e24ee5)
+
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/1f1003a2-7e5f-472b-aa01-e7606c2ed32c)
+
 
 # POM
 [pom.xml]()
