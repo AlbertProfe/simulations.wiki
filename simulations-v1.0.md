@@ -68,10 +68,20 @@ public class ImagePlayer {
 
 - [Repository]()
 
+```java
+package com.example.demo.repository;
+
+import com.example.demo.model.ImagePlayer;
+import org.springframework.data.mongodb.repository.MongoRepository;
+
+public interface ImagePlayerRepository  extends MongoRepository<ImagePlayer, String> {
+
+    //WE SHOULD MAKE SOME DERIVATED QUERIES
+}
+```
+
+
 # Service
-
-
-
 
 > [!NOTE]
 > To **populate** the db we should modify `RunnerFillingDB`
@@ -79,6 +89,26 @@ public class ImagePlayer {
 - [Service]()
 
 ```java
+package com.example.demo.service;
+
+import com.example.demo.model.ImagePlayer;
+import com.example.demo.repository.ImagePlayerRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import java.util.List;
+
+@Service
+public class ImagePlayerService {
+
+    @Autowired
+    ImagePlayerRepository imagePlayerRepository;
+
+
+    public List<ImagePlayer> findAllImages (){
+
+        return imagePlayerRepository.findAll();
+    }
+}
 
 ```
 
