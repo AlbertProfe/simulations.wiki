@@ -4,6 +4,8 @@
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
   - `MongoDB `dependency and
   - `application.properties` configuration: **string connection**
+  - MongoRepository, Service 
+ 
 
 # Project structure
 
