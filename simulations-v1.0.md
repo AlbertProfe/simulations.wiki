@@ -41,7 +41,7 @@ todo
 ```
 
 - **application.properties**:
-[application.propertiesl]()
+[application.properties]()
 
 ```xml
 	
