@@ -68,6 +68,9 @@ This lab will provide the two ways to `n:m` relationship, in this example, there
 
 # Service
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/63cc42b0-95a9-4279-9fdd-1b0472ede2ae)
+
+
 > [!NOTE]
 > To **populate** the db we should modify `RunnerFillingDB`
 
