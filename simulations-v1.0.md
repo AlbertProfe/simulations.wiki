@@ -19,6 +19,15 @@ todo
 	</dependency>
 ```
 
+- **application.properties**:
+
+```xml
+	
+#MongoDB-DATSSORUCE
+spring.data.mongodb.uri=mongodb+srv://simulationUser:1234@clustertest.138fac.mongodb.net/
+spring.data.mongodb.database=simulations
+```
+
 # Model
 
 ## **player** `1:n` **imagePlayer**
