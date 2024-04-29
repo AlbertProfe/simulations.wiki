@@ -1,6 +1,6 @@
 # Project overview
 
-  - Add `MongoDB` NoSQ to Spring Boot `simulations`
+  - Add `MongoDB` NoSQL to Spring Boot `simulations`
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
   - `MongoDB `dependency and
   - `application.properties` configuration: **string connection**
