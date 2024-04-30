@@ -46,12 +46,22 @@ todo
 - **application.properties**:
 [application.properties]()
 
-```xml
+```js
 	
-#MongoDB-DATASOURCE
+#MongoDB_DATASOURCE
 spring.data.mongodb.uri=mongodb+srv://simulationUser:1234@clustertest.138fac.mongodb.net/
 spring.data.mongodb.database=simulations
 ```
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/ca5ca6c7-215c-41a2-93a4-1eeacea8e08e)
+
+1. protocol: `mongodb+srv:`
+2. user: `simulationUser`
+3. password: `1234`
+4. cluster: `clustertest`
+5. Hash cluster: `138fac`
+6. DB: `simulations`
+
 
 # Model
 
