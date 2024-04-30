@@ -14,6 +14,9 @@ todo
 # MongoDB
 
 - [Reference Lab](https://albertprofe.dev/springboot/sblab0-6.html)
+- [Spring Boot Data](https://albertprofe.dev/springboot/boot-concepts-data.html)
+- [SQL to MongoDB Mapping Chart](https://www.mongodb.com/docs/manual/reference/sql-comparison/)
+- [BSON types](https://www.mongodb.com/docs/manual/reference/bson-types/#std-label-bson-types)
 
 ## Create DB & Collection
 
