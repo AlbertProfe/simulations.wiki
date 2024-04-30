@@ -156,3 +156,12 @@ public class ImagePlayerService {
 ```
 
 #  Output
+
+## Sprint Boot console
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5402bd2b-0d79-48bb-87e5-510fb5ab9ef9)
+
+
+## MongoDB console
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/85162887-811f-4958-88ec-da13aad719db)
