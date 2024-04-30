@@ -19,6 +19,8 @@ todo
 
 ## String Connection
 
+- [String Connection](https://www.mongodb.com/docs/v6.0/reference/connection-string/)
+
 ### Network access
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5b8770a8-d030-489c-afd9-a29d5e50ce55)
