@@ -8,6 +8,8 @@
  
 # Project structure
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/027e7d99-ddaa-46bc-9d6d-cec30ac1d1db)
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/2809b9dc-e216-458c-bc9c-53dcdb7e1a65)
 
 ### Commit with new changes
