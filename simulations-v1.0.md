@@ -48,7 +48,7 @@ todo
 
 ```xml
 	
-#MongoDB-DATSSORUCE
+#MongoDB-DATASOURCE
 spring.data.mongodb.uri=mongodb+srv://simulationUser:1234@clustertest.138fac.mongodb.net/
 spring.data.mongodb.database=simulations
 ```
