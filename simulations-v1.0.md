@@ -4,12 +4,15 @@
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
   - `MongoDB `dependency and
   - `application.properties` configuration: **string connection**
-  - MongoRepository, Service 
+  - MongoRepository and Service 
  
-
 # Project structure
 
-todo
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/2809b9dc-e216-458c-bc9c-53dcdb7e1a65)
+
+### Commit with new changes
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/84afa42d-7d13-438d-8505-1fe530d6f112)
 
 # MongoDB
 
@@ -41,7 +44,7 @@ MongoDB supports a DNS-constructed [seed list](https://www.mongodb.com/docs/manu
 
 
 # POM
-[pom.xml]()
+[pom.xml](https://github.com/AlbertProfe/simulations/blob/4ccf18b38e3ec4ad84db5949add9e340272b480c/pom.xml)
 
 - **dependencies**: mongoDB
 
@@ -53,7 +56,7 @@ MongoDB supports a DNS-constructed [seed list](https://www.mongodb.com/docs/manu
 ```
 
 - **application.properties**:
-[application.properties]()
+[application.properties](https://github.com/AlbertProfe/simulations/blob/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/resources/application.properties)
 
 ```js
 	
@@ -77,10 +80,9 @@ spring.data.mongodb.database=simulations
 ## **player** `1:n` **imagePlayer**
 
 
-
 ## Entities
 
--  [Model]()
+-  [Model](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/model)
 
 ### imagePlayer
 
@@ -109,7 +111,7 @@ public class ImagePlayer {
 
 # Repository
 
-- [Repository]()
+- [Repository](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/repository)
 
 ```java
 package com.example.demo.repository;
@@ -129,16 +131,21 @@ public interface ImagePlayerRepository  extends MongoRepository<ImagePlayer, Str
 > [!NOTE]
 > To **populate** the db we should modify `RunnerFillingDB`
 
-- [Service]()
+- [Service](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/service)
 
 ```java
 package com.example.demo.service;
 
 import com.example.demo.model.ImagePlayer;
 import com.example.demo.repository.ImagePlayerRepository;
+import com.github.javafaker.Faker;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
 
 @Service
 public class ImagePlayerService {
@@ -148,12 +155,58 @@ public class ImagePlayerService {
 
 
     public List<ImagePlayer> findAllImages (){
-
         return imagePlayerRepository.findAll();
     }
+
+    public Optional<ImagePlayer> findById (String id){
+        return imagePlayerRepository.findById(id);
+    }
+
+    public ImagePlayer createImagePlayer (ImagePlayer imagePlayer){
+        return imagePlayerRepository.save(imagePlayer);
+    }
+
+    public void deleteAll (){
+        imagePlayerRepository.deleteAll();
+    }
+
+    public void deleteById (String id){
+        imagePlayerRepository.deleteById(id);
+    }
+
+    // to-do: update ImagePlayer
+
+    public List<ImagePlayer> populate (){
+
+        List<ImagePlayer> imagePlayers = new ArrayList<>();
+
+        Faker faker = new Faker();
+
+        for (int i= 0; i < 10; i++){
+
+            ImagePlayer imagePlayer = new ImagePlayer();
+            imagePlayer.setId( UUID.randomUUID().toString());
+            imagePlayer.setNameImage(faker.funnyName().name());
+            imagePlayer.setType("BYTE RAW BASE64");
+            imagePlayer.setSize(faker.number().randomDouble(2, 100, 300));
+
+            imagePlayers.add(imagePlayer);
+            imagePlayerRepository.save(imagePlayer);
+
+
+        }
+
+        return imagePlayers;
+
+    }
+
 }
 
 ```
+
+# RunningFillingDB
+
+- [RunningFillingDB](https://github.com/AlbertProfe/simulations/blob/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
 #  Output
 
@@ -161,6 +214,7 @@ public class ImagePlayerService {
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5402bd2b-0d79-48bb-87e5-510fb5ab9ef9)
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/950d17f8-9871-43b9-8531-b05734d5dd45)
 
 ## MongoDB console
 
