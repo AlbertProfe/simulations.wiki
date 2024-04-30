@@ -2,7 +2,7 @@
 
   - Add `MongoDB` NoSQL to Spring Boot `simulations`
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
-  - `MongoDB `dependency and
+  - `MongoDB `dependency
   - `application.properties` configuration: **string connection**
   - MongoRepository and Service 
  
