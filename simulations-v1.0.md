@@ -210,13 +210,15 @@ public class ImagePlayerService {
 
 - [RunningFillingDB](https://github.com/AlbertProfe/simulations/blob/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/950d17f8-9871-43b9-8531-b05734d5dd45)
+
 #  Output
 
 ## Sprint Boot console
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5402bd2b-0d79-48bb-87e5-510fb5ab9ef9)
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/950d17f8-9871-43b9-8531-b05734d5dd45)
+
 
 ## MongoDB console
 
