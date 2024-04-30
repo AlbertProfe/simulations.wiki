@@ -108,7 +108,7 @@ One of the notable features of H2 Database is its ability to run in embedded mod
 > For self-hosted deployments, see [Replication](https://www.mongodb.com/docs/manual/replication/#std-label-replication) in the MongoDB manual to create a replica set.
 
 
-**Connect to your deployment**: Access deployments in the MongoDB Atlas UI or connect with [drivers](https://www.mongodb.com/docs/drivers/) or the [MongoDB Shell (mongosh)](https://www.mongodb.com/docs/mongodb-shell/) in the MongoDB manual.
+**Connect to your deployment**: Access deployments in the MongoDB [Atlas](https://www.mongodb.com/docs/manual/introduction/) UI or connect with [drivers](https://www.mongodb.com/docs/drivers/) or the [MongoDB Shell (mongosh)](https://www.mongodb.com/docs/mongodb-shell/) in the MongoDB manual.
 
 > To learn more, see [Find Your Connection String](https://www.mongodb.com/docs/manual/reference/connection-string/#std-label-find-connection-string) in the MongoDB manual.
 
