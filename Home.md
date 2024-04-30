@@ -26,8 +26,6 @@ end
 # Code iterations
 
 
-
-
 | Project Version | Commit |  Code Version | Commit |
 | -- | -- | -- | -- |
 | [project v0.1](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.1) | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service |   [GitHub code v0.1](https://github.com/AlbertProfe/simulations/tree/aa6160619d70a162ffc846c9c97d1cf3fac70ec8)   |  [aa6160](https://github.com/AlbertProfe/simulations/commit/aa6160619d70a162ffc846c9c97d1cf3fac70ec8) |
@@ -51,8 +49,9 @@ end
 
 > [!NOTE]
 > This project is a Spring Boot application created using Maven, with dependencies including:
-> - Lombok, Java Faker
-> - Web, H2, JPA,
+> - Lombok, Java Faker, JUnit
+> - Web, API Rest
+> - H2, JPA, MongoDB
 > - and Thymeleaf.
 >
 > It features a basic project structure and utilizes Spring Boot 3.2.3 and Thymeleaf 3.1.2 for API REST functionalities. 
@@ -76,6 +75,12 @@ Additionally, using JPA repository simplifies database operations, abstracting a
 # API Rest
 
 [API Rest documentation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
+
+A REST API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/24e2fda5-781e-4db8-b7ad-e554021ca921)
+
+
 
 # H2 database
 
