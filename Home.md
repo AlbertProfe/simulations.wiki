@@ -95,3 +95,36 @@ H2, the Java SQL database. The main features of H2 are:
 One of the notable features of H2 Database is its ability to run in embedded mode, where it can be embedded within Java applications, allowing developers to create self-contained applications with an embedded database. Additionally, H2 Database supports in-memory databases, which are stored entirely in RAM, providing extremely fast read and write operations, albeit with data being volatile and not persisted beyond the lifetime of the application.
 
 **H2 Database is popular among developers for its simplicity, performance, and ease of integration, making it a preferred choice for projects requiring an embedded or lightweight database solution.**
+
+# MongoDB
+
+**Deploy MongoDB**: Create a cluster in the MongoDB Atlas UI or the Atlas CLI quickly and easily. To learn more, see [Create a Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-new-cluster/) in the MongoDB Atlas documentation and [Get Started with Atlas](https://www.mongodb.com/docs/atlas/cli/stable/atlas-cli-getting-started/) in the Atlas CLI documentation. 
+
+> For self-hosted deployments, see [Replication](https://www.mongodb.com/docs/manual/replication/#std-label-replication) in the MongoDB manual to create a replica set.
+
+
+**Connect to your deployment**: Access deployments in the MongoDB Atlas UI or connect with [drivers](https://www.mongodb.com/docs/drivers/) or the [MongoDB Shell (mongosh)](https://www.mongodb.com/docs/mongodb-shell/) in the MongoDB manual.
+
+> To learn more, see [Find Your Connection String](https://www.mongodb.com/docs/manual/reference/connection-string/#std-label-find-connection-string) in the MongoDB manual.
+
+
+**Insert, query, update, or delete documents**: Perform CRUD operations in the MongoDB Atlas UI or by using the MongoDB Query API - with or without transactions.
+
+> To learn more, see [Create, View, Update, and Delete Documents](https://www.mongodb.com/docs/atlas/atlas-ui/documents/) in the MongoDB Atlas documentation and [MongoDB CRUD Operations](https://www.mongodb.com/docs/manual/crud/#std-label-crud) in the MongoDB manual.
+
+**Model your data**: Design your data schema to support frequent access patterns. You can update or enforce your schema at any point.
+
+> To learn more, see [Data Modeling Introduction](https://www.mongodb.com/docs/manual/data-modeling/#std-label-manual-data-modeling-intro) in the MongoDB manual.
+
+## Document Database
+
+> [!note]
+> A record in MongoDB is a document, which is a data structure composed of field and value pairs. MongoDB documents are similar to JSON objects. The values of fields may include other documents, arrays, and arrays of documents.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/48583f4f-ec51-40b0-ac21-e7834c52ba05)
+
+The advantages of using documents are:
+
+- Documents correspond to native data types in many programming languages.
+- Embedded documents and arrays reduce need for expensive joins.
+- Dynamic schema supports fluent polymorphism.
