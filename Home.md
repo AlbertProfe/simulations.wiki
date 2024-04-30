@@ -76,7 +76,7 @@ Additionally, using JPA repository simplifies database operations, abstracting a
 
 [API Rest documentation](https://documenter.getpostman.com/view/7473960/2sA2xnwV4w)
 
-A REST API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding.
+A [REST](https://blog.bytebytego.com/p/why-is-restful-api-so-popular) API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding.
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/24e2fda5-781e-4db8-b7ad-e554021ca921)
 
