@@ -33,8 +33,8 @@ end
 | [project v0.3](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.3)   | CRUD operations API Rest (**read/delete**) & Postman | [GitHub code v0.3](https://github.com/AlbertProfe/simulations/tree/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf)  | [726baf](https://github.com/AlbertProfe/simulations/commit/726baf0dcbb1a8f1a28a88e6f3d56ab9f882c3bf) |
 | [project v0.4](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.4)  | All CRUD operations API Rest `simulation` with `@OneToMany` bidirectional `player`-`user` & **Domains-packages**  |    |  |
 |  | `simulation` has a `String` `player`, **it is not an object**. So,`player` **is not assigned** to `simulation` on DB  | [GitHub code v0.4.0](https://github.com/AlbertProfe/simulations/tree/18db309ef916d00adb0fae97e9c1c4aff51d6d2e)   | [18db309](https://github.com/AlbertProfe/simulations/commit/18db309ef916d00adb0fae97e9c1c4aff51d6d2e) |
-|  | `player` **assigned** properly to `simulation` on DB  |  [GitHub code v0.4.1](https://github.com/AlbertProfe/simulations/tree/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
-|  | classs `player`: `simulations` list @OneToMany(mappedBy = "**player**", cascade = CascadeType.ALL)   |  [GitHub code v0.4.2](https://github.com/AlbertProfe/simulations/tree/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) | [db3334f](https://github.com/AlbertProfe/simulations/commit/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) |
+|  | `player` **assigned** properly to `simulation` on DB  |  [GitHub code v0.4.0](https://github.com/AlbertProfe/simulations/tree/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) | [1ef8b6d](https://github.com/AlbertProfe/simulations/commit/1ef8b6d93ac1bcac88fa0f001fb9390aa30b632c) |
+|  | classs `player`: `simulations` list @OneToMany(mappedBy = "**player**", cascade = CascadeType.ALL)   |  [GitHub code v0.4.1](https://github.com/AlbertProfe/simulations/tree/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) | [db3334f](https://github.com/AlbertProfe/simulations/commit/db3334ffe0c7fd0d2c61da9ead5f7b7e46e0fc1f) |
 | [project v0.5](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.5)   | adding **pull-request** `subscription` domain| [GitHub code v0.5](https://github.com/AlbertProfe/simulations/tree/ad9ed6550d69746d4039a66c3f918123dfbbd93a)  | [ad9ed65](https://github.com/AlbertProfe/simulations/commit/ad9ed6550d69746d4039a66c3f918123dfbbd93a) |
 | [project v0.6](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.6)   | adding **pull-request** `payment/card` domain and solve **merge-conflicts** | [GitHub code v0.6](https://github.com/AlbertProfe/simulations/tree/780867daec7a4bdffc709f991795bc8c7c824529)  | [780867d](https://github.com/AlbertProfe/simulations/commit/780867daec7a4bdffc709f991795bc8c7c824529) |
 | [project v0.7](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.7)   | adding **pull-request** `social` domain and solve **merge-conflicts** | [GitHub code v0.7](https://github.com/AlbertProfe/simulations/tree/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9)  | [f1812d4e](https://github.com/AlbertProfe/simulations/commit/f1812d4effd914e49eea29a2bb64a8e3b3e38ff9) |
@@ -44,6 +44,7 @@ end
 | [project v0.9](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.9)   | Populate whole DB-H2 tables: `Enrollment`, `TrafficTrial`, `University` | [GitHub code v0.9](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1)  | [9791b41](https://github.com/AlbertProfe/simulations/commit/9791b4105e0325d2ab7d4020f96d37c01f173ea1) |
 | [project v01.0](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)   | Add `mongoDB`, `player` `1:n` `imagePlayer`    |   |  |
 |    | Add `mongoDB` dependency, `imagePlayer` & test it | [GitHub code v1.0.0]()  | [???]() |
+|    |  `player` `1:n` `imagePlayer` | [GitHub code v1.0.1]()  | [???]() |
 
 # Summary
 
@@ -78,9 +79,8 @@ Additionally, using JPA repository simplifies database operations, abstracting a
 
 A [REST](https://blog.bytebytego.com/p/why-is-restful-api-so-popular) API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services. REST stands for representational state transfer and was created by computer scientist Roy Fielding.
 
-![image](https://github.com/AlbertProfe/simulations/assets/20115148/24e2fda5-781e-4db8-b7ad-e554021ca921)
 
-
+<img src='https://github.com/AlbertProfe/simulations/assets/20115148/24e2fda5-781e-4db8-b7ad-e554021ca921' width='825'>
 
 # H2 database
 
