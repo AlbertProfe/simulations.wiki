@@ -20,6 +20,10 @@ todo
 ## String Connection
 
 - [String Connection](https://www.mongodb.com/docs/v6.0/reference/connection-string/)
+- [String Connection Format](https://www.mongodb.com/docs/manual/reference/connection-string/#srv-connection-format)
+
+**SRV Connection Format**
+MongoDB supports a DNS-constructed [seed list](https://www.mongodb.com/docs/manual/reference/glossary/#std-term-seed-list). Using DNS to construct the available servers list allows more flexibility of deployment and the ability to change the servers in rotation without reconfiguring clients.
 
 ### Network access
 
