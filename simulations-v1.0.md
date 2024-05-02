@@ -47,6 +47,10 @@ This will **start** the `H2 database` server and display the **URL** where the `
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/1df8c71a-7924-4761-99b6-2619bce29b93)
 
+one the button is clicke the db is created, **remember the data configuration, you will need to configure application.properties**:
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/c741bd9b-6789-436b-ab57-db2582d6a4ee)
+
 
 6. **Connect to the new database**: Once the new database is created, click on the "Connect" button in the `H2 database` web interface and introduce the right parameters.
 
@@ -70,10 +74,11 @@ Password: ••••
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/8e09c9bc-70ff-4de4-ae50-1f58c945156d)
 
-and after that: 
+and after that `spring.jpa.hibernate.ddl-auto=none`
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/46a336c3-77f2-4e3a-940b-eb89a2a6b22c)
 
+**because schema db has already created!**
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5640267b-1848-4c92-a722-199f8e63c8ff)
 
