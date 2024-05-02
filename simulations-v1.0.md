@@ -19,6 +19,8 @@
 
 # H2 DB Local
 
+- [Reference lab](https://albertprofe.dev/springboot/boot-what-create-th-h2.html#h2-db-creation-step-by-step)
+
 1. Download the `H2 database`: Go to the `H2 database` website at [H2 DB](http://www.h2database.com) and download **the latest version of the H2 database for Linux**. You can download either the ZIP or the TAR package.
 
 2. Extract the downloaded file: Open the terminal and navigate to the folder where you downloaded the `H2 database. `Extract the contents of the downloaded file using the following command:
