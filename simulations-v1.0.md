@@ -49,7 +49,7 @@ This will **start** the `H2 database` server and display the **URL** where the `
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/1df8c71a-7924-4761-99b6-2619bce29b93)
 
-one the button is clicke the db is created, **remember the data configuration, you will need to configure application.properties**:
+once the button is clicked the db is created, **remember the data configuration, you will need to configure application.properties**:
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/c741bd9b-6789-436b-ab57-db2582d6a4ee)
 
