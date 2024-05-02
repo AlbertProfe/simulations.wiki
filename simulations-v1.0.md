@@ -4,7 +4,8 @@
   - **player** `@Entity` `1:n` **imagePlayer** `@Document` 
   - `MongoDB` dependency
   - `application.properties` configuration: **string connection**
-  - MongoRepository and Service 
+  - MongoRepository and Service
+  - H2 local (download install and create a local H2 DB) 
  
 # Project structure
 
@@ -40,13 +41,17 @@ chmod +x h2.s
 ```
 This will **start** the `H2 database` server and display the **URL** where the `H2 database` can be accessed.
 
-
-4. Connect to the `H2 database`: Open a web browser and enter the URL displayed in the terminal. The H2 database web interface will open in the browser.
-
+4. Check the `H2 database` console: Open a web browser and enter the URL displayed in the terminal. The H2 database web interface will open in the browser.
 
 5. Create a new database: In the `H2 database` web interface, click on the "Create a new database" button and follow the prompts to create a new database
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/1df8c71a-7924-4761-99b6-2619bce29b93)
+
+
 6. **Connect to the new database**: Once the new database is created, click on the "Connect" button in the `H2 database` web interface and introduce the right parameters.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/68e20b2b-cfea-4d50-85eb-203100e23f80)
+
 
 ``` {.bash .code-overflow-wrap filename="linux.sh"}
 
@@ -54,15 +59,16 @@ Saved Settings: Generic H2 (Server)
 Setting Name: Generic H2 (Server)
   
 Driver Class: org.h2.Driver
-JDBC URL: jdbc:h2:/home/albert/MyProjects/...
+JDBC URL: jdbc:h2:/home/albert/MyProjects/DataBase/db-instances/simulationsdb
 
 User Name: albert
 Password: ••••
 
 ```
 
+7. Use the `H2 database`: Now you can start using the `H2 database`. You can create tables, insert data, and perform queries using SQL commands. Configure the **application.properties** file
 
-7. Use the `H2 database`: Now you can start using the `H2 database`. You can create tables, insert data, and perform queries using SQL commands.
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/5640267b-1848-4c92-a722-199f8e63c8ff)
 
 # MongoDB
 
