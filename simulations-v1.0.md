@@ -16,6 +16,54 @@
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/84afa42d-7d13-438d-8505-1fe530d6f112)
 
+# H2 DB Local
+
+1. Download the `H2 database`: Go to the `H2 database` website at [H2 DB](http://www.h2database.com) and download **the latest version of the H2 database for Linux**. You can download either the ZIP or the TAR package.
+
+2. Extract the downloaded file: Open the terminal and navigate to the folder where you downloaded the `H2 database. `Extract the contents of the downloaded file using the following command:
+
+``` {.bash .code-overflow-wrap filename="linux.sh"}
+tar -zxvf h2-*.tar.gz
+```
+
+3. **Start the H2 database server**: Navigate to the `H2 database` directory and start the `H2 database` server by running the following command:
+
+``` {.bash .code-overflow-wrap filename="linux.sh"}
+java -jar h2*.jar
+```
+
+``` {.bash .code-overflow-wrap filename="linux.sh"}
+cd <download directory>
+unzip h2*.zip
+cd h2/bin
+chmod +x h2.s
+```
+This will **start** the `H2 database` server and display the **URL** where the `H2 database` can be accessed.
+
+
+4. Connect to the `H2 database`: Open a web browser and enter the URL displayed in the terminal. The H2 database web interface will open in the browser.
+
+
+5. Create a new database: In the `H2 database` web interface, click on the "Create a new database" button and follow the prompts to create a new database
+
+6. **Connect to the new database**: Once the new database is created, click on the "Connect" button in the `H2 database` web interface and introduce the right parameters.
+
+``` {.bash .code-overflow-wrap filename="linux.sh"}
+
+Saved Settings: Generic H2 (Server)
+Setting Name: Generic H2 (Server)
+  
+Driver Class: org.h2.Driver
+JDBC URL: jdbc:h2:/home/albert/MyProjects/...
+
+User Name: albert
+Password: ••••
+
+```
+
+
+7. Use the `H2 database`: Now you can start using the `H2 database`. You can create tables, insert data, and perform queries using SQL commands.
+
 # MongoDB
 
 - [Reference Lab](https://albertprofe.dev/springboot/sblab0-6.html)
