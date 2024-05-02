@@ -45,6 +45,7 @@ end
 | [project v01.0](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)   | Add `mongoDB`, `player` `1:n` `imagePlayer`    |   |  |
 |    | Add `mongoDB` dependency, `imagePlayer` & test it | [GitHub code v1.0.0](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c)  | [4ccf18](https://github.com/AlbertProfe/simulations/commit/4ccf18b38e3ec4ad84db5949add9e340272b480c) |
 |    |  `player` `1:n` `imagePlayer` & H2 DB local  | [GitHub code v1.0.1]()  | [???]() |
+|    |  queries `JPQL`  | [GitHub code v1.0.2]()  | [???]() |
 
 # Summary
 
