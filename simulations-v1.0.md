@@ -66,7 +66,14 @@ Password: ••••
 
 ```
 
-7. Use the `H2 database`: Now you can start using the `H2 database`. You can create tables, insert data, and perform queries using SQL commands. Configure the **application.properties** file
+7. Use the `H2 database`: Now you can start using the `H2 database`. You can create tables, insert data, and perform queries using SQL commands. Configure the **application.properties** file.
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/8e09c9bc-70ff-4de4-ae50-1f58c945156d)
+
+and after that: 
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/46a336c3-77f2-4e3a-940b-eb89a2a6b22c)
+
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5640267b-1848-4c92-a722-199f8e63c8ff)
 
