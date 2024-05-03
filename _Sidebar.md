@@ -19,3 +19,5 @@
 [v0.9 - Populate **entire db**](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.9)
 
 [v1.0 - mongoDB **imagePlayer**](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)
+
+[v1.1 - queries **JPQL**](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.1)
