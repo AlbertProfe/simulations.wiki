@@ -42,8 +42,8 @@ end
 |   | `n:m`: `Player` <1:n> `Enrollment` <n:1> `TrafficTrial`, basic **Unitary Test** `createOneEnrollment`  | [GitHub code v0.8.1](https://github.com/AlbertProfe/simulations/tree/136b737a5e8ec99e952c50048fd166ee5bbbad0e)  | [136b73](https://github.com/AlbertProfe/simulations/commit/136b737a5e8ec99e952c50048fd166ee5bbbad0e) |
 |   | `n:m`:  `TrafficTrial` <n:m> `University`, basic **Unitary Test** `createOneTrial_University`  | [GitHub code v0.8.2](https://github.com/AlbertProfe/simulations/tree/8d3471323d96ee38cde73ad1339afc9b6a2be574)  | [8d3471](https://github.com/AlbertProfe/simulations/commit/8d3471323d96ee38cde73ad1339afc9b6a2be574) |
 | [project v0.9](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.9)   | Populate whole DB-H2 tables: `Enrollment`, `TrafficTrial`, `University` | [GitHub code v0.9](https://github.com/AlbertProfe/simulations/tree/9791b4105e0325d2ab7d4020f96d37c01f173ea1)  | [9791b41](https://github.com/AlbertProfe/simulations/commit/9791b4105e0325d2ab7d4020f96d37c01f173ea1) |
-| [project v01.0](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)   | Add `mongoDB`, `player` `1:n` `imagePlayer`    |   |  |
-|    | Add `mongoDB` dependency, `imagePlayer` & test it | [GitHub code v1.0.0](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c)  | [4ccf18](https://github.com/AlbertProfe/simulations/commit/4ccf18b38e3ec4ad84db5949add9e340272b480c) |
+| [project v1.0](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)   | Add `mongoDB`, `player` `1:n` `imagePlayer`    |   |
+|    | Add `mongoDB` dependency, configure `application.properties`, `imagePlayer` & test it with **ApplicationRunner**  | [GitHub code v1.0.0](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c)  | [4ccf18](https://github.com/AlbertProfe/simulations/commit/4ccf18b38e3ec4ad84db5949add9e340272b480c) |
 |    |  `player` `1:n` `imagePlayer` & H2 DB local  | [GitHub code v1.0.1]()  | [???]() |
 |    |  queries `JPQL`  | [GitHub code v1.0.2]()  | [???]() |
 
