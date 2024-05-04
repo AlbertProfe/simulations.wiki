@@ -339,6 +339,11 @@ public void run(ApplicationArguments args) throws Exception {
     }
 
 ```
+player to add an image:
+
+```sql
+TRUE	37	13b67b18-5718-4ed2-ac1c-c95c47558ab7	Raphael
+```
 
 ### select image Request from Postman
 
@@ -384,3 +389,12 @@ JSON response
     "playerId": "13b67b18-5718-4ed2-ac1c-c95c47558ab7"
 }
 ```
+
+**imagePlayer on mongoDB:**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/c9e79b6d-9e7b-489a-a1c7-e9ddbaa32006)
+
+
+**player updated on H2 local:**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/e09068dd-8f76-41aa-83d9-e1a1b84ae6e1)
