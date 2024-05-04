@@ -299,7 +299,9 @@ public class ImagePlayerController {
 
     }
 
+// other methods restcontroller ...
 
+}
 ```
 
 # Service
