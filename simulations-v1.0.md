@@ -508,7 +508,7 @@ _class
 
 ### getImageById
 
-imagePlaerId to find: `c8521e15-5d4d-4991-8242-27fc10a8ec9f`
+`imagePlayerId` to find: `c8521e15-5d4d-4991-8242-27fc10a8ec9f`
 
 `http://localhost:8089/api/v1/imagePlayer/getImageById?id=c8521e15-5d4d-4991-8242-27fc10a8ec9f`
 
