@@ -214,7 +214,7 @@ public class Player {
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/47cad2f5-8f94-4189-8b86-af4d63f8003e)
 
 > [!NOTE]
-> To **populate** the db we should modify `RunnerFillingDB` and update schema. Once we have fake-data onlocal and cloud we MUST set DDL to none.
+> To **populate** the db we should modify `RunnerFillingDB` and update schema. Once we have fake-data on local and cloud we MUST set `DDL` to none.
 
 We are going to create upload method: both classes, `Player` and `ImagePlayer` will share ids **in a one-to-many relationship.**
 
