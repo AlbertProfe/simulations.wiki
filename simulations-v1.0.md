@@ -246,6 +246,7 @@ public interface ImagePlayerRepository  extends MongoRepository<ImagePlayer, Str
 ```
 # RestController
 
+## uploadImage
 
 ```java
 // imports ...
@@ -302,6 +303,24 @@ public class ImagePlayerController {
 // other methods restcontroller ...
 
 }
+```
+
+## getImageById
+
+```java
+   @GetMapping("/getImageById")
+    public ResponseEntity<byte[]> getImage(@RequestParam String id){
+
+        Optional<ImagePlayer> imagePlayer = imagePlayerRepository.findById(id);
+        HttpHeaders headers = new HttpHeaders();
+        headers.setContentType(MediaType.IMAGE_PNG);
+
+        if (imagePlayer.isPresent())
+            return new ResponseEntity<>( imagePlayer.get().getImageData().getData(), headers, HttpStatus.OK );
+        else  return ResponseEntity.notFound().build();
+    }
+
+
 ```
 
 # Service
@@ -486,3 +505,12 @@ _class
 **player updated on H2 local:**
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/e09068dd-8f76-41aa-83d9-e1a1b84ae6e1)
+
+### getImageById
+
+imagePlaerId to find: `c8521e15-5d4d-4991-8242-27fc10a8ec9f`
+
+`http://localhost:8089/api/v1/imagePlayer/getImageById?id=c8521e15-5d4d-4991-8242-27fc10a8ec9f`
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/1d4359b4-3f3d-459a-8fff-0f5e33b8106e)
+
