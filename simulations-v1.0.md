@@ -210,6 +210,8 @@ public class Player {
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/47cad2f5-8f94-4189-8b86-af4d63f8003e)
 
+> [!NOTE]
+> To **populate** the db we should modify `RunnerFillingDB`
 
 # Repository
 
@@ -229,9 +231,6 @@ public interface ImagePlayerRepository  extends MongoRepository<ImagePlayer, Str
 
 
 # Service
-
-> [!NOTE]
-> To **populate** the db we should modify `RunnerFillingDB`
 
 - [Service](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/service)
 
@@ -307,6 +306,9 @@ public class ImagePlayerService {
 ```
 
 # RunningFillingDB
+
+> [!NOTE]
+> To **populate** the db we should modify `RunnerFillingDB`
 
 - [RunningFillingDB](https://github.com/AlbertProfe/simulations/blob/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/utils/RunnerFillingDB.java)
 
