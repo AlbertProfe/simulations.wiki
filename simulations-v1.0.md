@@ -392,6 +392,20 @@ JSON response
 
 **imagePlayer on mongoDB:**
 
+```sql
+
+_id
+"c8521e15-5d4d-4991-8242-27fc10a8ec9f"
+imageName
+"avatar raphael"
+imageData
+Binary.createFromBase64('/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYn…', 0)
+playerId
+"13b67b18-5718-4ed2-ac1c-c95c47558ab7"
+_class
+"com.example.demo.model.ImagePlayer"
+```
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/c9e79b6d-9e7b-489a-a1c7-e9ddbaa32006)
 
 
