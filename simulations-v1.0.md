@@ -208,10 +208,26 @@ public class Player {
 
 ## **player** `1:n` **imagePlayer**
 
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/843e9f18-5790-4589-9c3f-dfaaf750ee42)
+
+
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/47cad2f5-8f94-4189-8b86-af4d63f8003e)
 
 > [!NOTE]
-> To **populate** the db we should modify `RunnerFillingDB`
+> To **populate** the db we should modify `RunnerFillingDB` and update schema. Once we have fake-data onlocal and cloud we MUST set DDL to none.
+
+We are going to create upload method: both classes, `Player` and `ImagePlayer` will share ids **in a one-to-many relationship.**
+
+- `Player` will be stored at **local H2 SQL DB.**
+- `ImagePlayer` will be stored at **MongoDB Cloud noSQL DB.**
+
+The code is designed to:
+
+- retrieve a `player` by its ID from a player repository.
+- It then checks if the `player` exists and sets the player ID for the new `imagePlayer` @Document.
+- If the `player` exists, it saves the `imagePLayer` @Document to the imagePlayer repository and adds the `imagePlayer` ID to the player’s list of imagePlayer IDs,
+- and then saves the updated player.
+
 
 # Repository
 
