@@ -45,7 +45,7 @@ end
 | [project v1.0](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.0)   | Add `mongoDB`, `player` `1:n` `imagePlayer`    |   |
 |    | Add `mongoDB` dependency, configure `application.properties`, `imagePlayer` & test it with **ApplicationRunner**  | [GitHub code v1.0.0](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c)  | [4ccf18](https://github.com/AlbertProfe/simulations/commit/4ccf18b38e3ec4ad84db5949add9e340272b480c) |
 |    |  `player` **@Entity** `1:n` `imagePlayer` **@Document**: `uploadImage`, `getImage` & **H2-DB local** (download, install, create, connect) | [GitHub code v1.0.1](https://github.com/AlbertProfe/simulations/tree/21e01f839e186259dd799e884757c8698cd82f3e)  | [21e01f](https://github.com/AlbertProfe/simulations/commit/21e01f839e186259dd799e884757c8698cd82f3e) |
-|    |  `player` **@Entity** `1:n` `imagePlayer` **@Document**: `getImageData` & polisy code | [GitHub code v1.0.2]()  | [???]() |
+|    |  `player` **@Entity** `1:n` `imagePlayer` **@Document**: `getImageData` & **polish/refactor** code | [GitHub code v1.0.2]()  | [???]() |
 |   [project v1.1](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.1) |  queries `JPQL`  | [GitHub code v1.1]()  | [???]() |
 
 # Summary
