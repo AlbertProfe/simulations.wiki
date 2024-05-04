@@ -147,15 +147,14 @@ spring.data.mongodb.database=simulations
 
 # Model
 
-## **player** `1:n` **imagePlayer**
-
+[![](https://mermaid.ink/img/pako:eNq1VU1v2zAM_SuCTlmWHHZNAwPr0gIF2mKDu8vgC2sxqQBZMmS5gFfkv0_-iEU7ypDDZgMx88RHkXyU_cFzI5BveK6gqnYSDhaKTDN_dQj7rqBByz56rL3WqbNSH5gU51jZeRNcasfggAR5NUYhaAa5k-904VFWbpvKolbgpNEJq0a7Cm6f340UDIQInotgEs6neeg7bY1SPsuE4cmMBR79FqMVCGdR-8ITJgtfZt-sBxEL-0AdFmnfQooNoY-Zpv0nNCrCdvtk9MHsbtmzSX88JgnJi40C3UTQctguttbl8wwFxhZdU07xnalfFfqW_57it43DPtQOHNxEyyKSXTlauUVwKL662XQ5WeCdgrJCSho6RudxlkEQ98oE-hnwJeEsgxKaArU7ZwgE9c1oIbsZZn9Pr8NfLOz3Mn-xEhRz5E-0hIn3v6_iP56an9qffVtJ1ySsPtkSY4GD6yKYgdSQ2LMmDV0irCt7FIK3ZyGmawnWzbrV9rBBsPem1qKb7HnRVK5kom6sbuq9uDgXserbxzBgGf-ScbZcr7219BY5dhuWG-1Anl6u_e9kozk7KDsnX9juMoGI0rt60nIwJzlcuRN9TVJKe_MVL9AWIIX_znUjkHH3hl5ZvvGmwD3UymU800fvCrUzaaNzvtl7YXDF69LLicOncUTRn2pjn4aPZ_tY8RL0L2NOPsc_C6NLpw?type=png)](https://mermaid.live/edit#pako:eNq1VU1v2zAM_SuCTlmWHHZNAwPr0gIF2mKDu8vgC2sxqQBZMmS5gFfkv0_-iEU7ypDDZgMx88RHkXyU_cFzI5BveK6gqnYSDhaKTDN_dQj7rqBByz56rL3WqbNSH5gU51jZeRNcasfggAR5NUYhaAa5k-904VFWbpvKolbgpNEJq0a7Cm6f340UDIQInotgEs6neeg7bY1SPsuE4cmMBR79FqMVCGdR-8ITJgtfZt-sBxEL-0AdFmnfQooNoY-Zpv0nNCrCdvtk9MHsbtmzSX88JgnJi40C3UTQctguttbl8wwFxhZdU07xnalfFfqW_57it43DPtQOHNxEyyKSXTlauUVwKL662XQ5WeCdgrJCSho6RudxlkEQ98oE-hnwJeEsgxKaArU7ZwgE9c1oIbsZZn9Pr8NfLOz3Mn-xEhRz5E-0hIn3v6_iP56an9qffVtJ1ySsPtkSY4GD6yKYgdSQ2LMmDV0irCt7FIK3ZyGmawnWzbrV9rBBsPem1qKb7HnRVK5kom6sbuq9uDgXserbxzBgGf-ScbZcr7219BY5dhuWG-1Anl6u_e9kozk7KDsnX9juMoGI0rt60nIwJzlcuRN9TVJKe_MVL9AWIIX_znUjkHH3hl5ZvvGmwD3UymU800fvCrUzaaNzvtl7YXDF69LLicOncUTRn2pjn4aPZ_tY8RL0L2NOPsc_C6NLpw)
 
 ## Entities
 
 -  [Model v1.0.0](https://github.com/AlbertProfe/simulations/tree/4ccf18b38e3ec4ad84db5949add9e340272b480c/src/main/java/com/example/demo/model)
 -  [Model v1.0.1]()
 
-[![](https://mermaid.ink/img/pako:eNq1VU1v2zAM_SuCTlmWHHZNAwPr0gIF2mKDu8vgC2sxqQBZMmS5gFfkv0_-iEU7ypDDZgMx88RHkXyU_cFzI5BveK6gqnYSDhaKTDN_dQj7rqBByz56rL3WqbNSH5gU51jZeRNcasfggAR5NUYhaAa5k-904VFWbpvKolbgpNEJq0a7Cm6f340UDIQInotgEs6neeg7bY1SPsuE4cmMBR79FqMVCGdR-8ITJgtfZt-sBxEL-0AdFmnfQooNoY-Zpv0nNCrCdvtk9MHsbtmzSX88JgnJi40C3UTQctguttbl8wwFxhZdU07xnalfFfqW_57it43DPtQOHNxEyyKSXTlauUVwKL662XQ5WeCdgrJCSho6RudxlkEQ98oE-hnwJeEsgxKaArU7ZwgE9c1oIbsZZn9Pr8NfLOz3Mn-xEhRz5E-0hIn3v6_iP56an9qffVtJ1ySsPtkSY4GD6yKYgdSQ2LMmDV0irCt7FIK3ZyGmawnWzbrV9rBBsPem1qKb7HnRVK5kom6sbuq9uDgXserbxzBgGf-ScbZcr7219BY5dhuWG-1Anl6u_e9kozk7KDsnX9juMoGI0rt60nIwJzlcuRN9TVJKe_MVL9AWIIX_znUjkHH3hl5ZvvGmwD3UymU800fvCrUzaaNzvtl7YXDF69LLicOncUTRn2pjn4aPZ_tY8RL0L2NOPsc_C6NLpw?type=png)](https://mermaid.live/edit#pako:eNq1VU1v2zAM_SuCTlmWHHZNAwPr0gIF2mKDu8vgC2sxqQBZMmS5gFfkv0_-iEU7ypDDZgMx88RHkXyU_cFzI5BveK6gqnYSDhaKTDN_dQj7rqBByz56rL3WqbNSH5gU51jZeRNcasfggAR5NUYhaAa5k-904VFWbpvKolbgpNEJq0a7Cm6f340UDIQInotgEs6neeg7bY1SPsuE4cmMBR79FqMVCGdR-8ITJgtfZt-sBxEL-0AdFmnfQooNoY-Zpv0nNCrCdvtk9MHsbtmzSX88JgnJi40C3UTQctguttbl8wwFxhZdU07xnalfFfqW_57it43DPtQOHNxEyyKSXTlauUVwKL662XQ5WeCdgrJCSho6RudxlkEQ98oE-hnwJeEsgxKaArU7ZwgE9c1oIbsZZn9Pr8NfLOz3Mn-xEhRz5E-0hIn3v6_iP56an9qffVtJ1ySsPtkSY4GD6yKYgdSQ2LMmDV0irCt7FIK3ZyGmawnWzbrV9rBBsPem1qKb7HnRVK5kom6sbuq9uDgXserbxzBgGf-ScbZcr7219BY5dhuWG-1Anl6u_e9kozk7KDsnX9juMoGI0rt60nIwJzlcuRN9TVJKe_MVL9AWIIX_znUjkHH3hl5ZvvGmwD3UymU800fvCrUzaaNzvtl7YXDF69LLicOncUTRn2pjn4aPZ_tY8RL0L2NOPsc_C6NLpw)
+
 
 ### imagePlayer
 
@@ -176,12 +175,41 @@ public class ImagePlayer {
     @Id
     private String id;
     private String playerId;
+    //private String nameImage;
     private String imageName;
     private String type;
     private Double size;
+    //private Binary dataImage;
     private Binary imageData;
 }
 ```
+### Player
+
+```java
+
+// imports ....
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Player {
+
+    @Id
+    private String id;
+    private String player;
+    private int age;
+    private boolean active;
+
+    private List<String> imagePlayerIds = new ArrayList<>();
+
+// methods ...
+
+```
+
+## **player** `1:n` **imagePlayer**
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/47cad2f5-8f94-4189-8b86-af4d63f8003e)
+
 
 # Repository
 
@@ -286,12 +314,26 @@ public class ImagePlayerService {
 
 #  Output
 
-## Sprint Boot console
+## Create connection and populate mongoDB
+
+### Sprint Boot console
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/5402bd2b-0d79-48bb-87e5-510fb5ab9ef9)
 
 
-
-## MongoDB console
+### MongoDB console
 
 ![image](https://github.com/AlbertProfe/simulations/assets/20115148/85162887-811f-4958-88ec-da13aad719db)
+
+## upload Image from Postman
+
+first at all, we work with local/cloud DB, so with once DBs are populated we don't to populate anymore :
+
+```java
+public void run(ApplicationArguments args) throws Exception {
+
+        //populate_H2_DB();
+        //testSimulationsMongoDB();
+    }
+
+```
