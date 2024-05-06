@@ -61,7 +61,7 @@ Then, install all dependencies, you do not need to do anything, Maven will do it
 ```terminal
 mvn run:demo
 ```
-To test the app just work with **H2 on memory**, so, in `application.properites` 
+To test the app just work with **H2 on memory**, so, in `application.properties` 
 
 ```terminal
 #H2 DATASOURCE local
