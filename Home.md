@@ -48,6 +48,41 @@ end
 |    |  `player` **@Entity** `1:n` `imagePlayer` **@Document**: `getImageData` & **polish/refactor** code | [GitHub code v1.0.2]()  | [???]() |
 |   [project v1.1](https://github.com/AlbertProfe/simulations/wiki/simulations-v1.1) |  queries `JPQL`  | [GitHub code v1.1]()  | [???]() |
 
+# How to exectute
+
+First at all, clone: 
+
+```terminal
+git clone AlbertProfe/simulations
+```
+
+Then, install all dependencies:
+
+```terminal
+npm install
+```
+To test the app just work with **H2 on memory**, so, in `application.properites` 
+
+```terminal
+#H2 DATASOURCE local
+#spring.datasource.url=jdbc:h2:/home/albert/MyProjects/DataBase/db-instances/simulationsdb
+#spring.datasource.username=albert
+#spring.datasource.password=1234
+
+#H2 DATASOURCE memory
+spring.datasource.url=jdbc:h2:mem:0f74afd0-eefb-4b37-af9f-64249cb2ffa2
+spring.datasource.username=sa
+spring.datasource.password=
+```
+and define your own **MongoDB** `string connection`:
+
+```terminal
+#MongoDB-DATASOURCE
+# IT IS FAKE DATA
+spring.data.mongodb.uri=mongodb+srv://simulationUser:12345678@clustertest.xxxxxx.mongodb.net/
+spring.data.mongodb.database=simulations
+```
+
 # Summary
 
 > [!NOTE]
