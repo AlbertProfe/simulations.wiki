@@ -422,7 +422,7 @@ public class ImagePlayerService {
 
 ## upload Image from Postman
 
-first at all, we work with local/cloud DB, so with once DBs are populated we don't to populate anymore:
+First at all, we are working with local/cloud DB, so once DBs are populated we don't need to populate anymore:
 
 ```java
 public void run(ApplicationArguments args) throws Exception {
@@ -432,7 +432,7 @@ public void run(ApplicationArguments args) throws Exception {
     }
 
 ```
-player to add an image:
+player whom to add an image avatar:
 
 ```sql
 TRUE	37	13b67b18-5718-4ed2-ac1c-c95c47558ab7	Raphael
