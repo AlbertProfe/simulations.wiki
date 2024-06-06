@@ -63,6 +63,15 @@ query.setParameter("salary", 50000);
 List<Employee> employees = query.getResultList();
 ```
 
+```java
+public interface UserRepository extends JpaRepository<User, Long> {
+
+  @Query("select u from User u where u.firstname = :firstname or u.lastname = :lastname")
+  User findByLastnameOrFirstname(@Param("lastname") String lastname,
+                                 @Param("firstname") String firstname);
+}
+```
+
 ## Native Queries
 
 Native queries are database-specific SQL queries.
