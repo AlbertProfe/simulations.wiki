@@ -183,6 +183,27 @@ class SomeClient {
   }
 }
 ```
+# PagingAndSortingRepository
+
+![image](https://github.com/AlbertProfe/simulations/assets/20115148/8b3c2703-a1e1-4f0b-a6b5-685c8c27ee56)
+
+It is a sub-interface of CrudRepository. It has two additional methods for Pagination and Sorting and inherited super-interface methods.
+
+
+```java
+
+public interface PagingAndSortingRepository<T, ID> extends Repository<T, ID> {
+
+  Iterable<T> findAll(Sort sort);
+  Page<T> findAll(Pageable pageable);
+}
+
+```
+
+Review the [PagingAndSortingRepository](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html) interface, the two methods, `findAll(Sort sort)` and `findAll(Pageable pageable)`, provide the core functionalities for sorting and pagination.
+
+
+In simple, make the repository bean extend the `PagingAndSortingRepository` interface, and **Spring Data** will automatically provide the **paging and sorting features.**
 
 # Examples
 
