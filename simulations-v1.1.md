@@ -7,6 +7,7 @@
 
 - [Defining Query Methods](https://docs.spring.io/spring-data/jpa/reference/repositories/query-methods-details.html)
 - [JPA Query Methods](https://docs.spring.io/spring-data/jpa/reference/jpa/query-methods.html)
+- Java and SQL: [three different approaches allong the time](https://albertprofe.dev/springboot/sblab1.html) 
  
  
 # Project structure
